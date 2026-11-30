@@ -1,0 +1,904 @@
+[
+ {
+  "dueAt": "2026-12-04T17:00:00-05:00",
+  "kind": "carrusel",
+  "id": "c01-nativa-es",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c01-nativa/01.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c01-nativa/02.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c01-nativa/03.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c01-nativa/04.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c01-nativa/05.png"
+  ],
+  "alts": [
+   "Lámina 1 de 5. Preguntas reales. ¿La app es realmente nativa? La pregunta que más nos hacen. iPhone con la ficha de un tenis de Paso Firme con fotos grandes y selector de talla.",
+   "Lámina 2 de 5. Respuesta corta: Sí. Está escrita en SwiftUI con Xcode. No es una web empaquetada.",
+   "Lámina 3 de 5. Por eso es rápida y usa haptics. Respuesta táctil al comprar, guardar favoritos y confirmar. iPhone con la tienda de Aura Active con categorías por prenda.",
+   "Lámina 4 de 5. Controles y materiales nativos de iOS. Efectos Liquid Glass, SF Symbols con dark mode, Dynamic Type y VoiceOver. iPhone con la pestaña de favoritos de Aura Active.",
+   "Lámina 5 de 5. Tu tienda, ahora una app iOS nativa. Botón «Agenda una demo». appifynative.com, link en la bio. Logo de Appify Native. Marcas y productos de demostración, solo ilustrativos."
+  ],
+  "text": "¿La app es realmente nativa?\n\nSí. Está escrita en SwiftUI con Xcode, no es una web empaquetada. Por eso es rápida y usa haptics, con controles nativos de iOS: efectos Liquid Glass, SF Symbols con dark mode, Dynamic Type y VoiceOver.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\nMarcas y productos de demostración, solo ilustrativos.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-04T20:00:00-05:00",
+  "kind": "carrusel",
+  "id": "c02-quien-publica-en",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c02-quien-publica/01.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c02-quien-publica/02.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c02-quien-publica/03.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c02-quien-publica/04.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c02-quien-publica/05.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c02-quien-publica/06.png"
+  ],
+  "alts": [
+   "Slide 1 of 6. Real questions. Who publishes your app on the App Store? Spoiler: not you.",
+   "Slide 2 of 6. Answer: We do. We prepare the submission and handle Apple’s review and the updates.",
+   "Slide 3 of 6. No developer account. You don’t need to create or pay for an Apple developer account.",
+   "Slide 4 of 6. The app is your brand’s. The app name, icon and App Store listing are your brand’s. iPhone showing the home screen of Paso Firme, a demo footwear store.",
+   "Slide 5 of 6. Your gateway stays in your company’s name. You get paid straight into your Stripe account.",
+   "Slide 6 of 6. Publishing is on us. “Book a demo” button. appifynative.com, link in bio. Appify Native logo. Demo brands and products, for illustration only."
+  ],
+  "text": "Who publishes your app on the App Store?\n\nWe do: we prepare the submission and handle Apple’s review and the updates. You don’t need to create or pay for a developer account. The app name, icon and listing are your brand’s, and your payment gateway stays in your company’s name: you get paid straight into your Stripe account.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-05T08:00:00-05:00",
+  "kind": "carrusel",
+  "id": "c02-quien-publica-es",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c02-quien-publica/01.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c02-quien-publica/02.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c02-quien-publica/03.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c02-quien-publica/04.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c02-quien-publica/05.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c02-quien-publica/06.png"
+  ],
+  "alts": [
+   "Lámina 1 de 6. Preguntas reales. ¿Quién publica tu app en la App Store? Spoiler: no tienes que hacerlo tú.",
+   "Lámina 2 de 6. Respuesta: Nosotros. Preparamos el envío y gestionamos la revisión de Apple y las actualizaciones.",
+   "Lámina 3 de 6. Sin cuenta de desarrollador. No necesitas crear ni pagar una cuenta de desarrollador de Apple.",
+   "Lámina 4 de 6. La app es de tu marca. El nombre de la app, el icono y la ficha en App Store son de tu marca. iPhone con inicio de Paso Firme, una tienda de calzado de demostración.",
+   "Lámina 5 de 6. Tu pasarela va a nombre de tu empresa. Cobras directo en tu cuenta de Stripe o Mercado Pago.",
+   "Lámina 6 de 6. De la publicación nos encargamos nosotros. Botón «Agenda una demo». appifynative.com, link en la bio. Logo de Appify Native. Marcas y productos de demostración, solo ilustrativos."
+  ],
+  "text": "¿Quién publica tu app en la App Store?\n\nNosotros: preparamos el envío, gestionamos la revisión de Apple y las actualizaciones. No necesitas crear ni pagar una cuenta de desarrollador. El nombre de la app, el icono y la ficha son de tu marca, y tu pasarela de pago va a nombre de tu empresa: cobras directo en tu cuenta de Stripe o Mercado Pago.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-05T11:00:00-05:00",
+  "kind": "carrusel",
+  "id": "c01-nativa-en",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c01-nativa/01.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c01-nativa/02.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c01-nativa/03.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c01-nativa/04.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c01-nativa/05.png"
+  ],
+  "alts": [
+   "Slide 1 of 5. Real questions. Is the app really native? The question we get the most. iPhone showing a Paso Firme sneaker page with large photos and a size picker.",
+   "Slide 2 of 5. Short answer: Yes. It’s written in SwiftUI with Xcode. Not a wrapped website.",
+   "Slide 3 of 5. That’s why it’s fast and uses haptics. Tactile feedback on purchases, favorites and confirmations. iPhone showing the Aura Active shop with categories by garment.",
+   "Slide 4 of 5. Native iOS controls and materials. Liquid Glass effects, SF Symbols with dark mode, Dynamic Type and VoiceOver. iPhone showing the Aura Active favorites tab.",
+   "Slide 5 of 5. Your store, now a native iOS app. “Book a demo” button. appifynative.com, link in bio. Appify Native logo. Demo brands and products, for illustration only."
+  ],
+  "text": "Is the app really native?\n\nYes. It’s written in SwiftUI with Xcode, not a wrapped website. That’s why it’s fast and uses haptics, with native iOS controls: Liquid Glass effects, SF Symbols with dark mode, Dynamic Type and VoiceOver.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\nDemo brands and products, for illustration only.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-05T14:00:00-05:00",
+  "kind": "carrusel",
+  "id": "c03-cuanto-tarda-es",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c03-cuanto-tarda/01.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c03-cuanto-tarda/02.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c03-cuanto-tarda/03.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c03-cuanto-tarda/04.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c03-cuanto-tarda/05.png"
+  ],
+  "alts": [
+   "Lámina 1 de 5. Preguntas reales. ¿Cuánto tarda tu app en estar lista? De tu tienda a la App Store, paso a paso.",
+   "Lámina 2 de 5. Un proyecto estándar: Unas 6–8 semanas. Es lo que suele tardar en publicarse.",
+   "Lámina 3 de 5. Paso a paso. Semana 1: Auditoría y alcance; Semanas 2–3: Prototipo con tu marca; Semanas 3–6: Builds en TestFlight; Semana 7+: Lanzamiento y mejoras mensuales.",
+   "Lámina 4 de 5. Desde la semana 3 ya la pruebas en tu iPhone. Con TestFlight, cada semana. iPhone con inicio de Aura Active, una tienda de ropa deportiva de demostración.",
+   "Lámina 5 de 5. Tu tienda, ahora una app. Botón «Agenda una demo». appifynative.com, link en la bio. Logo de Appify Native. Tiempos orientativos para un proyecto estándar; el alcance final los ajusta."
+  ],
+  "text": "¿Cuánto tarda tu app en estar lista?\n\nUn proyecto estándar suele publicarse en unas 6–8 semanas:\nSemana 1: auditoría y alcance.\nSemanas 2–3: prototipo con tu marca.\nSemanas 3–6: builds en TestFlight; pruebas la app en tu iPhone cada semana.\nSemana 7+: lanzamiento en App Store y mejoras mensuales.\n\nTiempos orientativos; el alcance final los ajusta.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\nMarcas y productos de demostración, solo ilustrativos.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-05T17:00:00-05:00",
+  "kind": "carrusel",
+  "id": "c07-paso-firme-en",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c07-paso-firme/01.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c07-paso-firme/02.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c07-paso-firme/03.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c07-paso-firme/04.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c07-paso-firme/05.png"
+  ],
+  "alts": [
+   "Slide 1 of 5. One app per brand. Paso Firme: footwear. An editorial home screen that sells the collection. iPhone showing the home screen of Paso Firme, a demo footwear store.",
+   "Slide 2 of 5. Shipping, exchanges and warranty in plain sight. It answers buying doubts before the first tap. iPhone showing Paso Firme collections, categories and best sellers.",
+   "Slide 3 of 5. Product page with large photos and a size picker. iPhone showing a Paso Firme sneaker page with large photos and a size picker.",
+   "Slide 4 of 5. Loyalty points on the home screen. iPhone showing the home screen of Paso Firme, a demo footwear store.",
+   "Slide 5 of 5. Want an app like this? “Book a demo” button. appifynative.com, link in bio. Appify Native logo. Demo brands and products, for illustration only."
+  ],
+  "text": "One app per brand: Paso Firme, footwear.\n\nAn editorial home screen that sells the collection and answers buying doubts before the first tap: shipping, exchanges and warranty in plain sight, a product page with large photos and a size picker, and a loyalty points block on the home screen.\n\nThe same technology, a different app for every kind of store.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\nDemo brands and products, for illustration only.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-05T20:00:00-05:00",
+  "kind": "carrusel",
+  "id": "c11-app-a-medida-es",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c11-app-a-medida/01.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c11-app-a-medida/02.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c11-app-a-medida/03.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c11-app-a-medida/04.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c11-app-a-medida/05.png"
+  ],
+  "alts": [
+   "Lámina 1 de 5. App a medida. ¿Tu empresa necesita una app interna? No todo es una tienda online.",
+   "Lámina 2 de 5. Una app hecha para cómo trabaja tu empresa. De uso interno, con una función específica.",
+   "Lámina 3 de 5. Por ejemplo: Control de inventario; Pedidos en campo; Inspecciones y checklists; Agenda de visitas; Reportes para tu equipo.",
+   "Lámina 4 de 5. La diseñamos y la desarrollamos en SwiftUI. La entregamos a tu equipo y después la mantenemos con actualizaciones y soporte.",
+   "Lámina 5 de 5. El alcance y el precio se acuerdan en una cotización. Botón «Cotiza tu app a medida». appifynative.com, link en la bio. Logo de Appify Native."
+  ],
+  "text": "¿Tu empresa necesita una app interna?\n\nHacemos apps de uso interno con una función específica, distintas de una tienda online: control de inventario, pedidos en campo, inspecciones y checklists, agenda de visitas, reportes para tu equipo.\n\nLa diseñamos y la desarrollamos en SwiftUI, la entregamos a tu equipo y después la mantenemos con actualizaciones y soporte. El alcance y el precio final se acuerdan en una cotización.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-06T08:00:00-05:00",
+  "kind": "carrusel",
+  "id": "c03-cuanto-tarda-en",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c03-cuanto-tarda/01.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c03-cuanto-tarda/02.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c03-cuanto-tarda/03.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c03-cuanto-tarda/04.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c03-cuanto-tarda/05.png"
+  ],
+  "alts": [
+   "Slide 1 of 5. Real questions. How long until your app is ready? From your store to the App Store, step by step.",
+   "Slide 2 of 5. A standard project: About 6–8 weeks. That’s how long it usually takes to launch.",
+   "Slide 3 of 5. Step by step. Week 1: Audit and scope; Weeks 2–3: Prototype with your brand; Weeks 3–6: Builds on TestFlight; Week 7+: Launch and monthly improvements.",
+   "Slide 4 of 5. From week 3 you try it on your iPhone. With TestFlight, every week. iPhone showing the home screen of Aura Active, a demo activewear store.",
+   "Slide 5 of 5. Your store, now an app. “Book a demo” button. appifynative.com, link in bio. Appify Native logo. Indicative timing for a standard project; final scope adjusts it."
+  ],
+  "text": "How long until your app is ready?\n\nA standard project usually launches in about 6–8 weeks:\nWeek 1: audit and scope.\nWeeks 2–3: prototype with your brand.\nWeeks 3–6: builds on TestFlight; you try the app on your iPhone every week.\nWeek 7+: App Store launch and monthly improvements.\n\nIndicative timing; final scope adjusts it.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\nDemo brands and products, for illustration only.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-06T11:00:00-05:00",
+  "kind": "carrusel",
+  "id": "c07-paso-firme-es",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c07-paso-firme/01.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c07-paso-firme/02.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c07-paso-firme/03.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c07-paso-firme/04.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c07-paso-firme/05.png"
+  ],
+  "alts": [
+   "Lámina 1 de 5. Una app por marca. Paso Firme: calzado. Una portada editorial que vende la colección. iPhone con inicio de Paso Firme, una tienda de calzado de demostración.",
+   "Lámina 2 de 5. Envío, cambios y garantía a la vista. Resuelve las dudas de compra antes del primer toque. iPhone con las colecciones, categorías y lo más vendido de Paso Firme.",
+   "Lámina 3 de 5. Ficha con fotos grandes y selector de talla. iPhone con la ficha de un tenis de Paso Firme con fotos grandes y selector de talla.",
+   "Lámina 4 de 5. Club de puntos en la portada. iPhone con inicio de Paso Firme, una tienda de calzado de demostración.",
+   "Lámina 5 de 5. ¿Quieres una app así? Botón «Agenda una demo». appifynative.com, link en la bio. Logo de Appify Native. Marcas y productos de demostración, solo ilustrativos."
+  ],
+  "text": "Una app por marca: Paso Firme, calzado.\n\nUna portada editorial que vende la colección y resuelve las dudas de compra antes del primer toque: envío, cambios y garantía a la vista, ficha con fotos grandes y selector de talla, y un bloque de club de puntos en la portada.\n\nLa misma tecnología, una app distinta para cada tipo de tienda.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\nMarcas y productos de demostración, solo ilustrativos.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-06T14:00:00-05:00",
+  "kind": "carrusel",
+  "id": "c11-app-a-medida-en",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c11-app-a-medida/01.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c11-app-a-medida/02.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c11-app-a-medida/03.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c11-app-a-medida/04.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c11-app-a-medida/05.png"
+  ],
+  "alts": [
+   "Slide 1 of 5. Custom app. Does your company need an internal app? Not everything is an online store.",
+   "Slide 2 of 5. An app built around how your company works. For internal use, with a specific function.",
+   "Slide 3 of 5. For example: Inventory control; Field orders; Inspections and checklists; Visit scheduling; Reports for your team.",
+   "Slide 4 of 5. We design and build it in SwiftUI. We hand it to your team, then maintain it with updates and support.",
+   "Slide 5 of 5. Scope and price are agreed in a quote. “Get a custom quote” button. appifynative.com, link in bio. Appify Native logo."
+  ],
+  "text": "Does your company need an internal app?\n\nWe build internal-use apps with a specific function, other than an online store: inventory control, field orders, inspections and checklists, visit scheduling, reports for your team.\n\nWe design and build it in SwiftUI, hand it to your team, and then maintain it with updates and support. Scope and final price are agreed in a quote.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-06T17:00:00-05:00",
+  "kind": "imagen",
+  "id": "i01-tienda-app-es",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/imagenes/ES/i01-tienda-app-ES.png"
+  ],
+  "alts": [
+   "Apps nativas para Shopify y WooCommerce. Tu tienda online, ahora una app iOS nativa. iPhone con inicio de Paso Firme, una tienda de calzado de demostración. Marcas y productos de demostración, solo ilustrativos."
+  ],
+  "text": "Tu tienda online, ahora una app iOS nativa.\n\nDiseñamos, desarrollamos y publicamos tu app en SwiftUI para tiendas Shopify y WooCommerce.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\nMarcas y productos de demostración, solo ilustrativos.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-06T20:00:00-05:00",
+  "kind": "imagen",
+  "id": "i02-pantalla-inicio-en",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/imagenes/EN/i02-pantalla-inicio-EN.png"
+  ],
+  "alts": [
+   "Your customers buy from their home screen. iPhone showing the home screen of Aura Active, a demo activewear store. Demo brands and products, for illustration only."
+  ],
+  "text": "Your customers buy from their home screen, and you take back control of the channel.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\nDemo brands and products, for illustration only.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-07T08:00:00-05:00",
+  "kind": "imagen",
+  "id": "i02-pantalla-inicio-es",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/imagenes/ES/i02-pantalla-inicio-ES.png"
+  ],
+  "alts": [
+   "Tus clientes compran desde la pantalla de inicio. iPhone con inicio de Aura Active, una tienda de ropa deportiva de demostración. Marcas y productos de demostración, solo ilustrativos."
+  ],
+  "text": "Tus clientes compran desde la pantalla de inicio, y tú recuperas el control del canal.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\nMarcas y productos de demostración, solo ilustrativos.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-07T11:00:00-05:00",
+  "kind": "imagen",
+  "id": "i01-tienda-app-en",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/imagenes/EN/i01-tienda-app-EN.png"
+  ],
+  "alts": [
+   "Native apps for Shopify and WooCommerce. Your online store, now a native iOS app. iPhone showing the home screen of Paso Firme, a demo footwear store. Demo brands and products, for illustration only."
+  ],
+  "text": "Your online store, now a native iOS app.\n\nWe design, build and ship your SwiftUI app for Shopify and WooCommerce stores.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\nDemo brands and products, for illustration only.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-07T14:00:00-05:00",
+  "kind": "slideshow",
+  "id": "s01-cuanto-tarda-es",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/slideshows/ES/s01-cuanto-tarda-ES.mp4"
+  ],
+  "text": "¿Cuánto tarda tu app en estar lista?\n\nUn proyecto estándar suele publicarse en unas 6–8 semanas:\nSemana 1: auditoría y alcance.\nSemanas 2–3: prototipo con tu marca.\nSemanas 3–6: builds en TestFlight; pruebas la app en tu iPhone cada semana.\nSemana 7+: lanzamiento en App Store y mejoras mensuales.\n\nTiempos orientativos; el alcance final los ajusta.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\nMarcas y productos de demostración, solo ilustrativos.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-07T17:00:00-05:00",
+  "kind": "carrusel",
+  "id": "c04-antes-de-empezar-en",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c04-antes-de-empezar/01.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c04-antes-de-empezar/02.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c04-antes-de-empezar/03.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c04-antes-de-empezar/04.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c04-antes-de-empezar/05.png"
+  ],
+  "alts": [
+   "Slide 1 of 5. Real questions. What do you need ready before we start? Just two things.",
+   "Slide 2 of 5. 01: Your Shopify or WooCommerce store. With API access. No store yet? We can build one on WooCommerce too.",
+   "Slide 3 of 5. 02: Your payment gateway, verified. Your Stripe account, set up and verified with your company documents.",
+   "Slide 4 of 5. What about Apple Pay?: Apple Pay* is part of the Enterprise plan. And it depends on Stripe allowing it on your account. * Apple Pay is part of the Enterprise plan.",
+   "Slide 5 of 5. Publishing and everything with Apple is on us. “Book a demo” button. appifynative.com, link in bio. Appify Native logo."
+  ],
+  "text": "What do you need ready before we start?\n\n1. Your Shopify or WooCommerce store with API access. No store yet? We can build one on WooCommerce too.\n2. Your Stripe account, set up and verified with your company documents.\n\nApple Pay* is enabled on the Enterprise plan and depends on Stripe allowing it on your account. The publishing and everything with Apple is on us.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\n* Apple Pay is part of the Enterprise plan.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-07T20:00:00-05:00",
+  "kind": "imagen",
+  "id": "i03-sincronizada-es",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/imagenes/ES/i03-sincronizada-ES.png"
+  ],
+  "alts": [
+   "Sincronizada con tu tienda. Catálogo, inventario y pedidos en tiempo real. Con Shopify o WooCommerce. iPhone con la tienda de Aura Active filtrada por leggings. Marcas y productos de demostración, solo ilustrativos."
+  ],
+  "text": "Catálogo, inventario y pedidos en tiempo real con Shopify o WooCommerce. La app se conecta a tu tienda existente.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\nMarcas y productos de demostración, solo ilustrativos.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-08T08:00:00-05:00",
+  "kind": "slideshow",
+  "id": "s01-cuanto-tarda-en",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/slideshows/EN/s01-cuanto-tarda-EN.mp4"
+  ],
+  "text": "How long until your app is ready?\n\nA standard project usually launches in about 6–8 weeks:\nWeek 1: audit and scope.\nWeeks 2–3: prototype with your brand.\nWeeks 3–6: builds on TestFlight; you try the app on your iPhone every week.\nWeek 7+: App Store launch and monthly improvements.\n\nIndicative timing; final scope adjusts it.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\nDemo brands and products, for illustration only.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-08T11:00:00-05:00",
+  "kind": "carrusel",
+  "id": "c04-antes-de-empezar-es",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c04-antes-de-empezar/01.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c04-antes-de-empezar/02.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c04-antes-de-empezar/03.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c04-antes-de-empezar/04.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c04-antes-de-empezar/05.png"
+  ],
+  "alts": [
+   "Lámina 1 de 5. Preguntas reales. ¿Qué necesitas tener listo antes de empezar? Solo dos cosas.",
+   "Lámina 2 de 5. 01: Tu tienda en Shopify o WooCommerce. Con acceso a su API. ¿Aún no tienes tienda? También te la montamos en WooCommerce.",
+   "Lámina 3 de 5. 02: Tu pasarela de pago, verificada. Creada y verificada con los documentos de tu empresa: Mercado Pago para Colombia o Stripe para el exterior.",
+   "Lámina 4 de 5. ¿Y Apple Pay?: Apple Pay* va en el plan Enterprise. Y depende de que Mercado Pago o Stripe lo permitan en tu cuenta. * Apple Pay va en el plan Enterprise.",
+   "Lámina 5 de 5. De la publicación y del trato con Apple nos encargamos nosotros. Botón «Agenda una demo». appifynative.com, link en la bio. Logo de Appify Native."
+  ],
+  "text": "¿Qué necesitas tener listo antes de empezar?\n\n1. Tu tienda en Shopify o WooCommerce, con acceso a su API. Si todavía no tienes tienda, también te la montamos en WooCommerce.\n2. Tu pasarela de pago ya creada y verificada con los documentos de tu empresa: Mercado Pago para Colombia o Stripe para el exterior.\n\nApple Pay* se activa en el plan Enterprise y depende de que Mercado Pago o Stripe lo permitan en tu cuenta. De la publicación y de todo el trato con Apple nos encargamos nosotros.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\n* Apple Pay va en el plan Enterprise.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-08T14:00:00-05:00",
+  "kind": "reel",
+  "id": "V4-es (repite)",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda1/es-v04.mp4"
+  ],
+  "text": "Tu tienda online, ahora una app iOS nativa.\n\nConvertimos tu Shopify o WooCommerce en una app nativa en SwiftUI: catálogo, inventario y pedidos en tiempo real, y cobras con Mercado Pago, Stripe o Apple Pay*, directo a tu cuenta.\n\nDiseñamos, desarrollamos y publicamos tu app. De tu tienda a la App Store.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\n* Apple Pay va en el plan Enterprise.\nMarcas y productos de demostración, solo ilustrativos.\n\n#Shopify #WooCommerce #Ecommerce #TiendaOnline #AppNativa #SwiftUI #iOS"
+ },
+ {
+  "dueAt": "2026-12-08T17:00:00-05:00",
+  "kind": "imagen",
+  "id": "i03-sincronizada-en",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/imagenes/EN/i03-sincronizada-EN.png"
+  ],
+  "alts": [
+   "Synced with your store. Catalog, inventory and orders in real time. With Shopify or WooCommerce. iPhone showing the Aura Active shop filtered by leggings. Demo brands and products, for illustration only."
+  ],
+  "text": "Catalog, inventory and orders in real time with Shopify or WooCommerce. The app connects to your existing store.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\nDemo brands and products, for illustration only.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-08T20:00:00-05:00",
+  "kind": "slideshow",
+  "id": "s02-antes-de-empezar-es",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/slideshows/ES/s02-antes-de-empezar-ES.mp4"
+  ],
+  "text": "¿Qué necesitas tener listo antes de empezar?\n\n1. Tu tienda en Shopify o WooCommerce, con acceso a su API. Si todavía no tienes tienda, también te la montamos en WooCommerce.\n2. Tu pasarela de pago ya creada y verificada con los documentos de tu empresa: Mercado Pago para Colombia o Stripe para el exterior.\n\nApple Pay* se activa en el plan Enterprise y depende de que Mercado Pago o Stripe lo permitan en tu cuenta. De la publicación y de todo el trato con Apple nos encargamos nosotros.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\n* Apple Pay va en el plan Enterprise.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-09T08:00:00-05:00",
+  "kind": "slideshow",
+  "id": "s02-antes-de-empezar-en",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/slideshows/EN/s02-antes-de-empezar-EN.mp4"
+  ],
+  "text": "What do you need ready before we start?\n\n1. Your Shopify or WooCommerce store with API access. No store yet? We can build one on WooCommerce too.\n2. Your Stripe account, set up and verified with your company documents.\n\nApple Pay* is enabled on the Enterprise plan and depends on Stripe allowing it on your account. The publishing and everything with Apple is on us.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\n* Apple Pay is part of the Enterprise plan.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-09T11:00:00-05:00",
+  "kind": "carrusel",
+  "id": "c05-productos-prohibidos-es",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c05-productos-prohibidos/01.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c05-productos-prohibidos/02.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c05-productos-prohibidos/03.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c05-productos-prohibidos/04.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c05-productos-prohibidos/05.png"
+  ],
+  "alts": [
+   "Lámina 1 de 5. Antes de empezar. Lo que no se puede vender en una app de App Store. Aunque tu tienda web sí lo venda.",
+   "Lámina 2 de 5. Apple revisa todo lo que la app muestra y vende. Aunque el catálogo llegue desde la API de Shopify o WooCommerce.",
+   "Lámina 3 de 5. Sus normas no permiten: Tabaco, vapeadores y sustancias controladas*; Armas de fuego y munición; Contenido sexual explícito; Productos falsificados o con marcas sin permiso. * Salvo farmacias y dispensarios de cannabis con licencia.",
+   "Lámina 4 de 5. Lo detectamos en la auditoría inicial. Si tu tienda vende algo de esto, excluimos esas categorías de la app. Siguen a la venta en tu web.",
+   "Lámina 5 de 5. Revisamos tu catálogo antes de empezar. Botón «Agenda una demo». appifynative.com, link en la bio. Logo de Appify Native."
+  ],
+  "text": "¿Qué productos no se pueden vender en una app de App Store?\n\nAunque el catálogo llegue desde la API de Shopify o WooCommerce, Apple revisa todo lo que la app muestra y vende. Sus normas no permiten vender tabaco, vapeadores ni sustancias controladas (salvo farmacias y dispensarios de cannabis con licencia), armas de fuego ni munición, contenido sexual explícito ni productos falsificados o que usen marcas sin permiso.\n\nSi tu tienda vende algo de esto, lo detectamos en la auditoría inicial y excluimos esas categorías de la app: siguen a la venta en tu web.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-09T14:00:00-05:00",
+  "kind": "reel",
+  "id": "V7-en (repite)",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda1/en-v07.mp4"
+  ],
+  "text": "Is the app really native?\n\nYes. It’s written in SwiftUI with Xcode, not a wrapped website. That’s why it’s fast and uses haptics.\n\n100% native SwiftUI code. We design, build and ship your app.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\nDemo brands and products, for illustration only.\n\n#Shopify #WooCommerce #Ecommerce #OnlineStore #NativeApp #SwiftUI #iOS"
+ },
+ {
+  "dueAt": "2026-12-09T17:00:00-05:00",
+  "kind": "imagen",
+  "id": "i04-un-toque-en",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/imagenes/EN/i04-un-toque-EN.png"
+  ],
+  "alts": [
+   "Your store, one tap away. iPhone showing a Paso Firme sneaker page with large photos and a size picker. Demo brands and products, for illustration only."
+  ],
+  "text": "Your store, one tap away. You control the experience and build direct relationships with your customers, without depending on search engines or social media.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\nDemo brands and products, for illustration only.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-09T20:00:00-05:00",
+  "kind": "slideshow",
+  "id": "s03-productos-prohibidos-es",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/slideshows/ES/s03-productos-prohibidos-ES.mp4"
+  ],
+  "text": "¿Qué productos no se pueden vender en una app de App Store?\n\nAunque el catálogo llegue desde la API de Shopify o WooCommerce, Apple revisa todo lo que la app muestra y vende. Sus normas no permiten vender tabaco, vapeadores ni sustancias controladas (salvo farmacias y dispensarios de cannabis con licencia), armas de fuego ni munición, contenido sexual explícito ni productos falsificados o que usen marcas sin permiso.\n\nSi tu tienda vende algo de esto, lo detectamos en la auditoría inicial y excluimos esas categorías de la app: siguen a la venta en tu web.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-10T08:00:00-05:00",
+  "kind": "carrusel",
+  "id": "c05-productos-prohibidos-en",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c05-productos-prohibidos/01.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c05-productos-prohibidos/02.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c05-productos-prohibidos/03.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c05-productos-prohibidos/04.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c05-productos-prohibidos/05.png"
+  ],
+  "alts": [
+   "Slide 1 of 5. Before we start. What you can’t sell in an App Store app. Even if your web store does.",
+   "Slide 2 of 5. Apple reviews everything the app shows and sells. Even when the catalog comes from the Shopify or WooCommerce API.",
+   "Slide 3 of 5. Its rules don’t allow: Tobacco, vapes and controlled substances*; Firearms and ammunition; Sexually explicit content; Counterfeit products or unlicensed brands. * Except licensed pharmacies and cannabis dispensaries.",
+   "Slide 4 of 5. We catch it in the initial audit. If your store sells any of these, we exclude those categories from the app. They stay for sale on your website.",
+   "Slide 5 of 5. We check your catalog before we start. “Book a demo” button. appifynative.com, link in bio. Appify Native logo."
+  ],
+  "text": "Which products can’t be sold in an App Store app?\n\nEven when the catalog comes from the Shopify or WooCommerce API, Apple reviews everything the app shows and sells. Its rules don’t allow selling tobacco, vapes, or controlled substances (except licensed pharmacies and cannabis dispensaries), firearms or ammunition, sexually explicit content, or counterfeit products or unlicensed brands.\n\nIf your store sells any of these, we catch it in the initial audit and exclude those categories from the app: they stay for sale on your website.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-10T11:00:00-05:00",
+  "kind": "imagen",
+  "id": "i04-un-toque-es",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/imagenes/ES/i04-un-toque-ES.png"
+  ],
+  "alts": [
+   "Tu tienda, a un toque de distancia. iPhone con la ficha de un tenis de Paso Firme con fotos grandes y selector de talla. Marcas y productos de demostración, solo ilustrativos."
+  ],
+  "text": "Tu tienda, a un toque de distancia. Controlas la experiencia y creas relaciones directas con tus clientes, sin depender de buscadores ni redes sociales.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\nMarcas y productos de demostración, solo ilustrativos.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-10T14:00:00-05:00",
+  "kind": "reel",
+  "id": "V4-en (repite)",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda1/en-v04.mp4"
+  ],
+  "text": "Your online store, now a native iOS app.\n\nWe turn your Shopify or WooCommerce store into a native SwiftUI app: catalog, inventory and orders synced in real time, and payments with Stripe and Apple Pay*, with money going straight to your account.\n\nWe design, build and ship your app. From your store to the App Store.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\n* Apple Pay is part of the Enterprise plan.\nDemo brands and products, for illustration only.\n\n#Shopify #WooCommerce #Ecommerce #OnlineStore #NativeApp #SwiftUI #iOS"
+ },
+ {
+  "dueAt": "2026-12-10T17:00:00-05:00",
+  "kind": "slideshow",
+  "id": "s03-productos-prohibidos-en",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/slideshows/EN/s03-productos-prohibidos-EN.mp4"
+  ],
+  "text": "Which products can’t be sold in an App Store app?\n\nEven when the catalog comes from the Shopify or WooCommerce API, Apple reviews everything the app shows and sells. Its rules don’t allow selling tobacco, vapes, or controlled substances (except licensed pharmacies and cannabis dispensaries), firearms or ammunition, sexually explicit content, or counterfeit products or unlicensed brands.\n\nIf your store sells any of these, we catch it in the initial audit and exclude those categories from the app: they stay for sale on your website.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-10T20:00:00-05:00",
+  "kind": "carrusel",
+  "id": "c06-rechazo-es",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c06-rechazo/01.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c06-rechazo/02.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c06-rechazo/03.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c06-rechazo/04.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c06-rechazo/05.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c06-rechazo/06.png"
+  ],
+  "alts": [
+   "Lámina 1 de 6. Preguntas reales. ¿Qué pasa si Apple rechaza la app? Te lo contamos sin rodeos.",
+   "Lámina 2 de 6. 01: Revisamos los motivos. Los que indica Apple en su respuesta.",
+   "Lámina 3 de 6. 02: Corregimos y la reenviamos. Hacemos los cambios necesarios para cumplir sus directrices y volvemos a enviarla.",
+   "Lámina 4 de 6. Por qué suele ir bien: Revisamos tu catálogo antes de empezar. Por eso los rechazos suelen ser por detalles corregibles.",
+   "Lámina 5 de 6. Con honestidad: La aprobación final la decide Apple. Y nadie puede garantizarla.",
+   "Lámina 6 de 6. Nos encargamos de todo el trato con Apple. Botón «Agenda una demo». appifynative.com, link en la bio. Logo de Appify Native."
+  ],
+  "text": "¿Qué pasa si Apple rechaza la app?\n\nRevisamos los motivos que indica Apple, hacemos los cambios necesarios para cumplir sus directrices y volvemos a enviarla. Como revisamos tu catálogo antes de empezar, los rechazos suelen ser por detalles corregibles. Aun así, la aprobación final la decide Apple y nadie puede garantizarla.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-11T08:00:00-05:00",
+  "kind": "carrusel",
+  "id": "c06-rechazo-en",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c06-rechazo/01.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c06-rechazo/02.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c06-rechazo/03.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c06-rechazo/04.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c06-rechazo/05.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c06-rechazo/06.png"
+  ],
+  "alts": [
+   "Slide 1 of 6. Real questions. What if Apple rejects the app? Straight answer.",
+   "Slide 2 of 6. 01: We review the reasons. The ones Apple states in its reply.",
+   "Slide 3 of 6. 02: We fix it and resubmit. We make the changes needed to meet its guidelines and send it again.",
+   "Slide 4 of 6. Why it usually goes well: We check your catalog before starting. So rejections are usually about fixable details.",
+   "Slide 5 of 6. Honestly: Final approval is Apple’s decision. And nobody can guarantee it.",
+   "Slide 6 of 6. We handle everything with Apple. “Book a demo” button. appifynative.com, link in bio. Appify Native logo."
+  ],
+  "text": "What if Apple rejects the app?\n\nWe review Apple’s stated reasons, make the changes needed to meet its guidelines, and resubmit. Because we check your catalog before starting, rejections are usually about fixable details. Still, final approval is Apple’s decision and nobody can guarantee it.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-11T11:00:00-05:00",
+  "kind": "imagen",
+  "id": "i05-disenamos-es",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/imagenes/ES/i05-disenamos-ES.png"
+  ],
+  "alts": [
+   "Diseñamos, desarrollamos y publicamos tu app en SwiftUI. iPhone con la tienda de Aura Active con categorías por prenda. Marcas y productos de demostración, solo ilustrativos."
+  ],
+  "text": "Diseñamos, desarrollamos y publicamos tu app en SwiftUI. Código 100% nativo y publicación en App Store.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\nMarcas y productos de demostración, solo ilustrativos.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-11T14:00:00-05:00",
+  "kind": "reel",
+  "id": "V8-es (repite)",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda1/es-v08.mp4"
+  ],
+  "text": "Una app por marca: Aura Active, ropa deportiva.\n\nMucha imagen, compra rápida por prenda y favoritos a un toque para quien vuelve cada temporada. Portada con carrusel de colecciones, compra por prenda con categorías visuales, pestaña de favoritos y filtros por categoría.\n\nLa misma tecnología, una app distinta para cada tipo de tienda.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\nMarcas y productos de demostración, solo ilustrativos.\n\n#Shopify #WooCommerce #Ecommerce #TiendaOnline #AppNativa #SwiftUI #RopaDeportiva"
+ },
+ {
+  "dueAt": "2026-12-11T17:00:00-05:00",
+  "kind": "slideshow",
+  "id": "s04-paso-firme-en",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/slideshows/EN/s04-paso-firme-EN.mp4"
+  ],
+  "text": "One app per brand: Paso Firme, footwear.\n\nAn editorial home screen that sells the collection and answers buying doubts before the first tap: shipping, exchanges and warranty in plain sight, a product page with large photos and a size picker, and a loyalty points block on the home screen.\n\nThe same technology, a different app for every kind of store.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\nDemo brands and products, for illustration only.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-11T20:00:00-05:00",
+  "kind": "carrusel",
+  "id": "c08-aura-active-es",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c08-aura-active/01.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c08-aura-active/02.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c08-aura-active/03.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c08-aura-active/04.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c08-aura-active/05.png"
+  ],
+  "alts": [
+   "Lámina 1 de 5. Una app por marca. Aura Active: ropa deportiva. Mucha imagen y compra rápida. iPhone con inicio de Aura Active, una tienda de ropa deportiva de demostración.",
+   "Lámina 2 de 5. Portada con carrusel de colecciones. Para quien vuelve cada temporada. iPhone con la portada de Aura Active con sets y leggings.",
+   "Lámina 3 de 5. Compra por prenda con categorías visuales. Sets, leggings, tops y accesorios. iPhone con la tienda de Aura Active filtrada por leggings.",
+   "Lámina 4 de 5. Favoritos a un toque. Pestaña de favoritos y filtros por categoría. iPhone con la pestaña de favoritos de Aura Active.",
+   "Lámina 5 de 5. ¿Quieres una app así? Botón «Agenda una demo». appifynative.com, link en la bio. Logo de Appify Native. Marcas y productos de demostración, solo ilustrativos."
+  ],
+  "text": "Una app por marca: Aura Active, ropa deportiva.\n\nMucha imagen, compra rápida por prenda y favoritos a un toque para quien vuelve cada temporada: portada con carrusel de colecciones, compra por prenda con categorías visuales, pestaña de favoritos y filtros por categoría.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\nMarcas y productos de demostración, solo ilustrativos.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-12T08:00:00-05:00",
+  "kind": "imagen",
+  "id": "i05-disenamos-en",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/imagenes/EN/i05-disenamos-EN.png"
+  ],
+  "alts": [
+   "We design, build and ship your SwiftUI app. iPhone showing the Aura Active shop with categories by garment. Demo brands and products, for illustration only."
+  ],
+  "text": "We design, build and ship your SwiftUI app. 100% native code and App Store launch.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\nDemo brands and products, for illustration only.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-12T11:00:00-05:00",
+  "kind": "slideshow",
+  "id": "s04-paso-firme-es",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/slideshows/ES/s04-paso-firme-ES.mp4"
+  ],
+  "text": "Una app por marca: Paso Firme, calzado.\n\nUna portada editorial que vende la colección y resuelve las dudas de compra antes del primer toque: envío, cambios y garantía a la vista, ficha con fotos grandes y selector de talla, y un bloque de club de puntos en la portada.\n\nLa misma tecnología, una app distinta para cada tipo de tienda.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\nMarcas y productos de demostración, solo ilustrativos.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-12T14:00:00-05:00",
+  "kind": "reel",
+  "id": "V9-en (repite)",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda1/en-v09.mp4"
+  ],
+  "text": "From your store to the App Store, step by step.\n\nWeek 1: audit and scope. Weeks 2–3: prototype with your brand. Weeks 3–6: builds on TestFlight, try the app on your iPhone every week. Week 7+: release and monthly improvements.\n\nA standard project usually launches in about 6–8 weeks. Indicative timing; final scope adjusts it.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\n#Shopify #WooCommerce #Ecommerce #OnlineStore #NativeApp #AppStore #SwiftUI"
+ },
+ {
+  "dueAt": "2026-12-12T17:00:00-05:00",
+  "kind": "carrusel",
+  "id": "c08-aura-active-en",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c08-aura-active/01.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c08-aura-active/02.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c08-aura-active/03.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c08-aura-active/04.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c08-aura-active/05.png"
+  ],
+  "alts": [
+   "Slide 1 of 5. One app per brand. Aura Active: activewear. Image-led and quick to shop. iPhone showing the home screen of Aura Active, a demo activewear store.",
+   "Slide 2 of 5. Home screen with a collections carousel. For people who come back every season. iPhone showing the Aura Active home with sets and leggings.",
+   "Slide 3 of 5. Shop by garment with visual categories. Sets, leggings, tops and accessories. iPhone showing the Aura Active shop filtered by leggings.",
+   "Slide 4 of 5. One-tap favorites. A favorites tab and category filters. iPhone showing the Aura Active favorites tab.",
+   "Slide 5 of 5. Want an app like this? “Book a demo” button. appifynative.com, link in bio. Appify Native logo. Demo brands and products, for illustration only."
+  ],
+  "text": "One app per brand: Aura Active, activewear.\n\nImage-led, quick shopping by garment and one-tap favorites for people who come back every season: a home screen with a collections carousel, shop by garment with visual categories, a favorites tab and category filters.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\nDemo brands and products, for illustration only.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-12T20:00:00-05:00",
+  "kind": "imagen",
+  "id": "i06-haptics-es",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/imagenes/ES/i06-haptics-ES.png"
+  ],
+  "alts": [
+   "Human Interface. Respuesta táctil en compras, favoritos y confirmaciones. iPhone con la pestaña de favoritos de Aura Active. Marcas y productos de demostración, solo ilustrativos."
+  ],
+  "text": "Feedback táctil con Core Haptics en compras, favoritos y confirmaciones. Interacciones al estilo Apple que refuerzan tu marca en cada toque.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\nMarcas y productos de demostración, solo ilustrativos.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-13T08:00:00-05:00",
+  "kind": "imagen",
+  "id": "i06-haptics-en",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/imagenes/EN/i06-haptics-EN.png"
+  ],
+  "alts": [
+   "Human Interface. Haptic feedback on purchases, favorites and confirmations. iPhone showing the Aura Active favorites tab. Demo brands and products, for illustration only."
+  ],
+  "text": "Core Haptics feedback on purchases, favorites and confirmations. Interactions the Apple way that reinforce your brand with every tap.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\nDemo brands and products, for illustration only.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-13T11:00:00-05:00",
+  "kind": "slideshow",
+  "id": "s05-por-que-nativa-es",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/slideshows/ES/s05-por-que-nativa-ES.mp4"
+  ],
+  "text": "¿Por qué una app nativa?\n\nDiseño: efectos Liquid Glass y controles nativos, SF Symbols con dark mode, Dynamic Type y VoiceOver.\nRendimiento: escrita en SwiftUI, no es una web empaquetada. Por eso es rápida y usa haptics.\nSeguridad: los pagos van por tu propia pasarela, verificada con los documentos de tu empresa, y el dinero entra directo a tu cuenta. Apple revisa todo lo que la app muestra y vende antes de publicarla.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\nMarcas y productos de demostración, solo ilustrativos.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-13T14:00:00-05:00",
+  "kind": "reel",
+  "id": "V7-es (repite)",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda1/es-v07.mp4"
+  ],
+  "text": "¿La app es realmente nativa?\n\nSí. Está escrita en SwiftUI con Xcode, no es una web empaquetada. Por eso es rápida y usa haptics.\n\nCódigo 100% nativo en SwiftUI. Diseñamos, desarrollamos y publicamos tu app.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\nMarcas y productos de demostración, solo ilustrativos.\n\n#Shopify #WooCommerce #Ecommerce #TiendaOnline #AppNativa #SwiftUI #iOS"
+ },
+ {
+  "dueAt": "2026-12-13T17:00:00-05:00",
+  "kind": "carrusel",
+  "id": "c10-pagos-en",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c10-pagos/01.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c10-pagos/02.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c10-pagos/03.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c10-pagos/04.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c10-pagos/05.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c10-pagos/06.png"
+  ],
+  "alts": [
+   "Slide 1 of 6. Integrated payments. How do you get paid in your app? Through your own gateway.",
+   "Slide 2 of 6. Stripe, built into the app. With your own account.",
+   "Slide 3 of 6. Money goes straight to your account. Your gateway stays in your company’s name, verified with its documents.",
+   "Slide 4 of 6. Enterprise plan: Plus Apple Pay*. It depends on Stripe allowing it on your account. * Apple Pay is part of the Enterprise plan.",
+   "Slide 5 of 6. What’s yours stays yours. Your brand, your catalog, your customers and your payment gateway.",
+   "Slide 6 of 6. Your store, now an app. “Book a demo” button. appifynative.com, link in bio. Appify Native logo."
+  ],
+  "text": "How do you get paid in your app?\n\nThrough your own Stripe account. Your gateway stays in your company’s name and money goes straight to your account. Apple Pay* is part of the Enterprise plan.\n\nYour brand, catalog, customers and payment gateway stay yours.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\n* Apple Pay is part of the Enterprise plan.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-13T20:00:00-05:00",
+  "kind": "carrusel",
+  "id": "c09-dulce-nube-es",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c09-dulce-nube/01.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c09-dulce-nube/02.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c09-dulce-nube/03.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c09-dulce-nube/04.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c09-dulce-nube/05.png"
+  ],
+  "alts": [
+   "Lámina 1 de 5. Una app por marca. Dulce Nube: repostería. Una app pensada para pedir con tiempo. iPhone con inicio de Dulce Nube, una repostería de demostración, con entrega estimada.",
+   "Lámina 2 de 5. Entrega estimada y zonas de domicilio. Desde la portada. iPhone con inicio de Dulce Nube, una repostería de demostración, con entrega estimada.",
+   "Lámina 3 de 5. Especial del día y categorías por postre. Macarons, chocolates, cupcakes y tortas. iPhone con la tienda de Dulce Nube con categorías por tipo de postre.",
+   "Lámina 4 de 5. Presentación por porciones. Y pago local con Mercado Pago. iPhone con la ficha de una torta de Dulce Nube con presentación por porciones.",
+   "Lámina 5 de 5. ¿Quieres una app así? Botón «Agenda una demo». appifynative.com, link en la bio. Logo de Appify Native. Marcas y productos de demostración, solo ilustrativos."
+  ],
+  "text": "Una app por marca: Dulce Nube, repostería y regalos.\n\nUna app pensada para pedir con tiempo: portada con entrega estimada y zonas de domicilio, producto especial del día, categorías por tipo de postre y ficha con presentación por porciones y pago con Mercado Pago.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\nMarcas y productos de demostración, solo ilustrativos.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-14T08:00:00-05:00",
+  "kind": "slideshow",
+  "id": "s05-por-que-nativa-en",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/slideshows/EN/s05-por-que-nativa-EN.mp4"
+  ],
+  "text": "Why a native app?\n\nDesign: Liquid Glass effects and native controls, SF Symbols with dark mode, Dynamic Type and VoiceOver.\nPerformance: written in SwiftUI, not a wrapped website. That’s why it’s fast and uses haptics.\nSecurity: payments go through your own gateway, verified with your company documents, and money goes straight to your account. Apple reviews everything the app shows and sells before it goes live.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\nDemo brands and products, for illustration only.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-14T11:00:00-05:00",
+  "kind": "imagen",
+  "id": "i07-pruebas-es",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/imagenes/ES/i07-pruebas-ES.png"
+  ],
+  "alts": [
+   "Confianza y soporte. Pruebas funcionales antes de cada release y publicación oficial en App Store. iPhone con la tienda de Paso Firme con filtros por tipo de calzado. Marcas y productos de demostración, solo ilustrativos."
+  ],
+  "text": "Pruebas funcionales antes de cada release y publicación oficial en App Store, con actualizaciones mensuales para mantener la app al día con iOS.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\nMarcas y productos de demostración, solo ilustrativos.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-14T14:00:00-05:00",
+  "kind": "reel",
+  "id": "V13-en (repite)",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda1/en-v13.mp4"
+  ],
+  "text": "Why a native app?\n\nDesign: Liquid Glass effects and native controls, SF Symbols with dark mode, Dynamic Type and VoiceOver.\n\nPerformance: written in SwiftUI, not a wrapped website. That’s why it’s fast and uses haptics.\n\nSecurity: payments go through your own gateway, verified with your company documents, and money goes straight to your account. Apple reviews everything the app shows and sells before it goes live.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\nDemo brands and products, for illustration only.\n\n#NativeApp #SwiftUI #iOS #Shopify #WooCommerce #Ecommerce #OnlineStore"
+ },
+ {
+  "dueAt": "2026-12-14T17:00:00-05:00",
+  "kind": "slideshow",
+  "id": "s06-app-a-medida-en",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/slideshows/EN/s06-app-a-medida-EN.mp4"
+  ],
+  "text": "Does your company need an internal app?\n\nWe build internal-use apps with a specific function, other than an online store: inventory control, field orders, inspections and checklists, visit scheduling, reports for your team.\n\nWe design and build it in SwiftUI, hand it to your team, and then maintain it with updates and support. Scope and final price are agreed in a quote.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-14T20:00:00-05:00",
+  "kind": "carrusel",
+  "id": "c10-pagos-es",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c10-pagos/01.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c10-pagos/02.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c10-pagos/03.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c10-pagos/04.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c10-pagos/05.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c10-pagos/06.png"
+  ],
+  "alts": [
+   "Lámina 1 de 6. Pagos integrados. ¿Cómo cobras en tu app? Con tu propia pasarela.",
+   "Lámina 2 de 6. Mercado Pago para Colombia. Stripe para el exterior. Integrados en la app.",
+   "Lámina 3 de 6. El dinero entra directo a tu cuenta. Tu pasarela va a nombre de tu empresa, verificada con sus documentos.",
+   "Lámina 4 de 6. Plan Enterprise: Y Apple Pay*. Depende de que Mercado Pago o Stripe lo permitan en tu cuenta. * Apple Pay va en el plan Enterprise.",
+   "Lámina 5 de 6. Lo tuyo sigue siendo tuyo. Tu marca, tu catálogo, tus clientes y tu pasarela de pago.",
+   "Lámina 6 de 6. Tu tienda, ahora una app. Botón «Agenda una demo». appifynative.com, link en la bio. Logo de Appify Native."
+  ],
+  "text": "¿Cómo cobras en tu app?\n\nCon tu propia pasarela: Mercado Pago para Colombia y Stripe para el exterior. Va a nombre de tu empresa y el dinero entra directo a tu cuenta. Apple Pay* va en el plan Enterprise.\n\nTu marca, tu catálogo, tus clientes y tu pasarela de pago siguen siendo tuyos.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\n* Apple Pay va en el plan Enterprise.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-15T08:00:00-05:00",
+  "kind": "imagen",
+  "id": "i07-pruebas-en",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/imagenes/EN/i07-pruebas-EN.png"
+  ],
+  "alts": [
+   "Trust and support. Functional tests before every release and official App Store publishing. iPhone showing the Paso Firme shop with filters by type of shoe. Demo brands and products, for illustration only."
+  ],
+  "text": "Functional tests before every release and official App Store publishing, with monthly updates to keep the app current with iOS.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\nDemo brands and products, for illustration only.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-15T11:00:00-05:00",
+  "kind": "slideshow",
+  "id": "s06-app-a-medida-es",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/slideshows/ES/s06-app-a-medida-ES.mp4"
+  ],
+  "text": "¿Tu empresa necesita una app interna?\n\nHacemos apps de uso interno con una función específica, distintas de una tienda online: control de inventario, pedidos en campo, inspecciones y checklists, agenda de visitas, reportes para tu equipo.\n\nLa diseñamos y la desarrollamos en SwiftUI, la entregamos a tu equipo y después la mantenemos con actualizaciones y soporte. El alcance y el precio final se acuerdan en una cotización.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-15T14:00:00-05:00",
+  "kind": "reel",
+  "id": "V9-es (repite)",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda1/es-v09.mp4"
+  ],
+  "text": "De tu tienda a la App Store, paso a paso.\n\nSemana 1: auditoría y alcance. Semanas 2–3: prototipo con tu marca. Semanas 3–6: builds en TestFlight, pruebas la app en tu iPhone cada semana. Semana 7+: lanzamiento y mejoras mensuales.\n\nUn proyecto estándar suele publicarse en unas 6–8 semanas. Tiempos indicativos; el alcance final los ajusta.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\n#Shopify #WooCommerce #Ecommerce #TiendaOnline #AppNativa #AppStore #SwiftUI"
+ },
+ {
+  "dueAt": "2026-12-15T17:00:00-05:00",
+  "kind": "carrusel",
+  "id": "c12-por-que-nativa-en",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c12-por-que-nativa/01.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c12-por-que-nativa/02.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c12-por-que-nativa/03.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c12-por-que-nativa/04.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c12-por-que-nativa/05.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/EN/c12-por-que-nativa/06.png"
+  ],
+  "alts": [
+   "Slide 1 of 6. Why a native app. Design, performance and security. Three reasons to go native. iPhone showing the home screen of Aura Active, a demo activewear store.",
+   "Slide 2 of 6. Design: Liquid Glass effects and native controls. SF Symbols with dark mode, Dynamic Type and VoiceOver. iPhone showing the Aura Active shop filtered by leggings.",
+   "Slide 3 of 6. Performance: Written in SwiftUI. Not a wrapped website. That’s why it’s fast and uses haptics. iPhone showing a Paso Firme sneaker page with large photos and a size picker.",
+   "Slide 4 of 6. Security: Payments through your own gateway. Verified with your company documents. Money goes straight to your account.",
+   "Slide 5 of 6. Security: Apple reviews the app before it goes live. Everything the app shows and sells.",
+   "Slide 6 of 6. Your store, now a native iOS app. “Book a demo” button. appifynative.com, link in bio. Appify Native logo. Demo brands and products, for illustration only."
+  ],
+  "text": "Why a native app?\n\nDesign: Liquid Glass effects and native controls, SF Symbols with dark mode, Dynamic Type and VoiceOver.\nPerformance: written in SwiftUI, not a wrapped website. That’s why it’s fast and uses haptics.\nSecurity: payments go through your own gateway, verified with your company documents, and money goes straight to your account. Apple reviews everything the app shows and sells before it goes live.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\nDemo brands and products, for illustration only.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-15T20:00:00-05:00",
+  "kind": "imagen",
+  "id": "i08-lo-tuyo-es",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/imagenes/ES/i08-lo-tuyo-ES.png"
+  ],
+  "alts": [
+   "Tu marca, tu catálogo, tus clientes y tu pasarela siguen siendo tuyos. iPhone con las colecciones, categorías y lo más vendido de Paso Firme. Marcas y productos de demostración, solo ilustrativos."
+  ],
+  "text": "La app y su código los desarrollamos y mantenemos nosotros; tu marca, tu catálogo, tus clientes y tu pasarela de pago siguen siendo tuyos.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\nMarcas y productos de demostración, solo ilustrativos.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-16T08:00:00-05:00",
+  "kind": "imagen",
+  "id": "i08-lo-tuyo-en",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/imagenes/EN/i08-lo-tuyo-EN.png"
+  ],
+  "alts": [
+   "Your brand, catalog, customers and gateway stay yours. iPhone showing Paso Firme collections, categories and best sellers. Demo brands and products, for illustration only."
+  ],
+  "text": "We build and maintain the app and its code; your brand, catalog, customers and payment gateway stay yours.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\nDemo brands and products, for illustration only.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-16T11:00:00-05:00",
+  "kind": "carrusel",
+  "id": "c12-por-que-nativa-es",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c12-por-que-nativa/01.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c12-por-que-nativa/02.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c12-por-que-nativa/03.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c12-por-que-nativa/04.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c12-por-que-nativa/05.png",
+   "https://vazzhh.github.io/appify-redes/tanda2/carruseles/ES/c12-por-que-nativa/06.png"
+  ],
+  "alts": [
+   "Lámina 1 de 6. Por qué una app nativa. Diseño, rendimiento y seguridad. Tres razones para ir nativo. iPhone con inicio de Aura Active, una tienda de ropa deportiva de demostración.",
+   "Lámina 2 de 6. Diseño: Efectos Liquid Glass y controles nativos. SF Symbols con dark mode, Dynamic Type y VoiceOver. iPhone con la tienda de Aura Active filtrada por leggings.",
+   "Lámina 3 de 6. Rendimiento: Escrita en SwiftUI. No es una web empaquetada. Por eso es rápida y usa haptics. iPhone con la ficha de un tenis de Paso Firme con fotos grandes y selector de talla.",
+   "Lámina 4 de 6. Seguridad: Pagos por tu propia pasarela. Verificada con los documentos de tu empresa. El dinero entra directo a tu cuenta.",
+   "Lámina 5 de 6. Seguridad: Apple revisa la app antes de publicarla. Todo lo que la app muestra y vende.",
+   "Lámina 6 de 6. Tu tienda, ahora una app iOS nativa. Botón «Agenda una demo». appifynative.com, link en la bio. Logo de Appify Native. Marcas y productos de demostración, solo ilustrativos."
+  ],
+  "text": "¿Por qué una app nativa?\n\nDiseño: efectos Liquid Glass y controles nativos, SF Symbols con dark mode, Dynamic Type y VoiceOver.\nRendimiento: escrita en SwiftUI, no es una web empaquetada. Por eso es rápida y usa haptics.\nSeguridad: los pagos van por tu propia pasarela, verificada con los documentos de tu empresa, y el dinero entra directo a tu cuenta. Apple revisa todo lo que la app muestra y vende antes de publicarla.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\nMarcas y productos de demostración, solo ilustrativos.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-16T14:00:00-05:00",
+  "kind": "reel",
+  "id": "V6-en (repite)",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda1/en-v06.mp4"
+  ],
+  "text": "Integrated payments.\n\nStripe and Apple Pay*. Money goes straight to your account.\n\nYour brand, catalog, customers and payment gateway stay yours.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\n* Apple Pay is part of the Enterprise plan.\nDemo brands and products, for illustration only.\n\n#Shopify #WooCommerce #Ecommerce #OnlineStore #NativeApp #Stripe #ApplePay"
+ },
+ {
+  "dueAt": "2026-12-16T17:00:00-05:00",
+  "kind": "imagen",
+  "id": "i09-misma-tecnologia-en",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/imagenes/EN/i09-misma-tecnologia-EN.png"
+  ],
+  "alts": [
+   "One app per brand. The same technology, a different app for every store. iPhone showing the home screen of Paso Firme, a demo footwear store; the home screen of Aura Active, a demo activewear store. Demo brands and products, for illustration only."
+  ],
+  "text": "The same technology, a different app for every kind of store. The design, the home screen and the way people shop change; catalog, cart, payments and orders work the same in all of them.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\nDemo brands and products, for illustration only.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-16T20:00:00-05:00",
+  "kind": "imagen",
+  "id": "i10-pedir-con-tiempo-es",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/imagenes/ES/i10-pedir-con-tiempo-ES.png"
+  ],
+  "alts": [
+   "Dulce Nube. Una app pensada para pedir con tiempo. iPhone con la ficha de una torta de Dulce Nube con presentación por porciones. Marcas y productos de demostración, solo ilustrativos."
+  ],
+  "text": "Dulce Nube: una app pensada para pedir con tiempo, con fecha de entrega, presentaciones por porciones y pago local desde el inicio.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\nMarcas y productos de demostración, solo ilustrativos.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-17T08:00:00-05:00",
+  "kind": "imagen",
+  "id": "i09-misma-tecnologia-es",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda2/imagenes/ES/i09-misma-tecnologia-ES.png"
+  ],
+  "alts": [
+   "Una app por marca. La misma tecnología, una app distinta para cada tienda. iPhone con inicio de Paso Firme, una tienda de calzado de demostración; inicio de Aura Active, una tienda de ropa deportiva de demostración; inicio de Dulce Nube, una repostería de demostración, con entrega estimada. Marcas y productos de demostración, solo ilustrativos."
+  ],
+  "text": "La misma tecnología, una app distinta para cada tipo de tienda. Cambian el diseño, la portada y la forma de comprar; el catálogo, el carrito, los pagos y los pedidos funcionan igual en todas.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\nMarcas y productos de demostración, solo ilustrativos.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+ },
+ {
+  "dueAt": "2026-12-17T14:00:00-05:00",
+  "kind": "reel",
+  "id": "V11-es (repite)",
+  "urls": [
+   "https://vazzhh.github.io/appify-redes/tanda1/es-v11.mp4"
+  ],
+  "text": "Una app por marca: Paso Firme, calzado.\n\nUna portada editorial que vende la colección y resuelve las dudas de compra antes del primer toque: colección destacada con envío, cambios y garantía a la vista, ficha con fotos grandes y selector de talla, y bloque de club de puntos en la portada.\n\nLa misma tecnología, una app distinta para cada tipo de tienda.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\nMarcas y productos de demostración, solo ilustrativos.\n\n#Shopify #WooCommerce #Ecommerce #TiendaOnline #AppNativa #SwiftUI #Calzado"
+ }
+]
