@@ -98,3 +98,83 @@ Captions: los de cada carpeta `FINAL n` con el cierre «Agenda una demo en appif
 | mié 16 dic | 20:00 | imagen | i10-pedir-con-tiempo-es |
 | jue 17 dic | 08:00 | imagen | i09-misma-tecnologia-es |
 | jue 17 dic | 14:00 | reel | V11-es (repite) |
+
+## Tanda 3 — programada el 2026-11-30 (73 posts, 17 dic 11:00 – 31 dic 20:00)
+
+Piezas en `tanda3/` (53 nuevas: 20 carruseles, 21 imágenes, 12 slideshows; i21 Dulce Nube solo ES). Relleno: 14 reels de la tanda 1 a las 14:00 y 6 slideshows de la tanda 2, todos a 7 días o más de su salida anterior. c20/s08 (plan 2027) van del 26 al 31; i18 (temporadas) el 17 y 18. Nunca el mismo tema dos veces el mismo día. Detalle con captions en `plan3.json`.
+
+| Fecha | Hora | Tipo | Pieza |
+|---|---|---|---|
+| jue 17 dic | 11:00 | imagen | i18-temporadas-es |
+| jue 17 dic | 17:00 | carrusel | c18-que-cambia-en |
+| jue 17 dic | 20:00 | carrusel | c13-mitos-es |
+| vie 18 dic | 08:00 | imagen | i18-temporadas-en |
+| vie 18 dic | 11:00 | carrusel | c18-que-cambia-es |
+| vie 18 dic | 14:00 | reel | V8-en (repite) |
+| vie 18 dic | 17:00 | carrusel | c13-mitos-en |
+| vie 18 dic | 20:00 | imagen | i16-listo-ios-es |
+| sáb 19 dic | 08:00 | imagen | i11-carrito-en |
+| sáb 19 dic | 11:00 | slideshow | s07-mitos-es |
+| sáb 19 dic | 14:00 | reel | V13-es (repite) |
+| sáb 19 dic | 17:00 | imagen | i16-listo-ios-en |
+| sáb 19 dic | 20:00 | carrusel | c15-un-equipo-es |
+| dom 20 dic | 08:00 | slideshow | s01-cuanto-tarda-es (repite) |
+| dom 20 dic | 11:00 | imagen | i11-carrito-es |
+| dom 20 dic | 14:00 | reel | V6-es (repite) |
+| dom 20 dic | 17:00 | slideshow | s07-mitos-en |
+| dom 20 dic | 20:00 | imagen | i19-un-solo-equipo-es |
+| lun 21 dic | 08:00 | carrusel | c14-sin-tienda-en |
+| lun 21 dic | 11:00 | carrusel | c16-fundador-es |
+| lun 21 dic | 14:00 | reel | V10-en (repite) |
+| lun 21 dic | 17:00 | carrusel | c15-un-equipo-en |
+| lun 21 dic | 20:00 | carrusel | c17-actualizaciones-es |
+| mar 22 dic | 08:00 | slideshow | s04-paso-firme-en (repite) |
+| mar 22 dic | 11:00 | carrusel | c22-control-canal-es |
+| mar 22 dic | 14:00 | reel | V12-es (repite) |
+| mar 22 dic | 17:00 | carrusel | c16-fundador-en |
+| mar 22 dic | 20:00 | carrusel | c14-sin-tienda-es |
+| mié 23 dic | 08:00 | carrusel | c17-actualizaciones-en |
+| mié 23 dic | 11:00 | imagen | i20-datos-propios-es |
+| mié 23 dic | 14:00 | reel | V11-en (repite) |
+| mié 23 dic | 17:00 | imagen | i19-un-solo-equipo-en |
+| mié 23 dic | 20:00 | carrusel | c19-fidelizacion-es |
+| jue 24 dic | 08:00 | slideshow | s05-por-que-nativa-es (repite) |
+| jue 24 dic | 11:00 | carrusel | c21-diseno-en |
+| jue 24 dic | 14:00 | reel | V10-es (repite) |
+| jue 24 dic | 17:00 | imagen | i12-idea-tienda-app-es |
+| jue 24 dic | 20:00 | carrusel | c22-control-canal-en |
+| vie 25 dic | 08:00 | imagen | i13-quien-construye-es |
+| vie 25 dic | 11:00 | imagen | i14-stack-en |
+| vie 25 dic | 14:00 | reel | V12-en (repite) |
+| vie 25 dic | 17:00 | imagen | i15-entregas-es |
+| vie 25 dic | 20:00 | imagen | i17-accesibilidad-en |
+| sáb 26 dic | 08:00 | carrusel | c20-plan-2027-es |
+| sáb 26 dic | 11:00 | slideshow | s09-que-cambia-en |
+| sáb 26 dic | 14:00 | reel | V5-es (repite) |
+| sáb 26 dic | 17:00 | slideshow | s10-actualizaciones-es |
+| sáb 26 dic | 20:00 | slideshow | s11-un-equipo-en |
+| dom 27 dic | 08:00 | slideshow | s08-plan-2027-es |
+| dom 27 dic | 11:00 | slideshow | s01-cuanto-tarda-en (repite) |
+| dom 27 dic | 14:00 | reel | V4-es (repite) |
+| dom 27 dic | 17:00 | slideshow | s12-sin-tienda-es |
+| dom 27 dic | 20:00 | carrusel | c19-fidelizacion-en |
+| lun 28 dic | 08:00 | carrusel | c20-plan-2027-en |
+| lun 28 dic | 11:00 | carrusel | c21-diseno-es |
+| lun 28 dic | 14:00 | reel | V7-en (repite) |
+| lun 28 dic | 17:00 | imagen | i12-idea-tienda-app-en |
+| lun 28 dic | 20:00 | imagen | i14-stack-es |
+| mar 29 dic | 08:00 | slideshow | s08-plan-2027-en |
+| mar 29 dic | 11:00 | slideshow | s04-paso-firme-es (repite) |
+| mar 29 dic | 14:00 | reel | V8-es (repite) |
+| mar 29 dic | 17:00 | imagen | i13-quien-construye-en |
+| mar 29 dic | 20:00 | imagen | i17-accesibilidad-es |
+| mié 30 dic | 08:00 | slideshow | s05-por-que-nativa-en (repite) |
+| mié 30 dic | 11:00 | imagen | i21-pago-local-es |
+| mié 30 dic | 14:00 | reel | V4-en (repite) |
+| mié 30 dic | 17:00 | imagen | i15-entregas-en |
+| mié 30 dic | 20:00 | slideshow | s09-que-cambia-es |
+| jue 31 dic | 08:00 | imagen | i20-datos-propios-en |
+| jue 31 dic | 11:00 | slideshow | s11-un-equipo-es |
+| jue 31 dic | 14:00 | reel | V9-en (repite) |
+| jue 31 dic | 17:00 | slideshow | s10-actualizaciones-en |
+| jue 31 dic | 20:00 | slideshow | s12-sin-tienda-en |
