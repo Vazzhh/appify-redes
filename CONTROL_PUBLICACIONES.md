@@ -178,3 +178,85 @@ Piezas en `tanda3/` (53 nuevas: 20 carruseles, 21 imágenes, 12 slideshows; i21 
 | jue 31 dic | 14:00 | reel | V9-en (repite) |
 | jue 31 dic | 17:00 | slideshow | s10-actualizaciones-en |
 | jue 31 dic | 20:00 | slideshow | s12-sin-tienda-en |
+
+## Tanda 4 — programada el 2026-12-01 (75 posts, 1 ene 08:00 – 15 ene 20:00)
+
+54 piezas nuevas en `tanda4/`, 15 reels de la tanda 1 a las 14:00 y 6 slideshows de la tanda 2 (s02, s03 y s06). Calendario en `plan4.json`.
+
+| Fecha | Hora | Tipo | Pieza |
+|---|---|---|---|
+| vie 1 ene | 08:00 | carrusel | c23-propositos-2027-es |
+| vie 1 ene | 11:00 | imagen | i22-2027-inicio-en |
+| vie 1 ene | 14:00 | reel | V7-es (repite) |
+| vie 1 ene | 17:00 | carrusel | c27-como-es-la-demo-es |
+| vie 1 ene | 20:00 | carrusel | c25-checklist-en |
+| sáb 2 ene | 08:00 | slideshow | s13-propositos-2027-es |
+| sáb 2 ene | 11:00 | imagen | i22-2027-inicio-es |
+| sáb 2 ene | 14:00 | reel | V13-en (repite) |
+| sáb 2 ene | 17:00 | carrusel | c27-como-es-la-demo-en |
+| sáb 2 ene | 20:00 | carrusel | c25-checklist-es |
+| dom 3 ene | 08:00 | carrusel | c23-propositos-2027-en |
+| dom 3 ene | 11:00 | slideshow | s16-como-es-la-demo-es |
+| dom 3 ene | 14:00 | reel | V9-es (repite) |
+| dom 3 ene | 17:00 | carrusel | c30-apps-internas-en |
+| dom 3 ene | 20:00 | carrusel | c29-sin-tecnicismos-es |
+| lun 4 ene | 08:00 | slideshow | s13-propositos-2027-en |
+| lun 4 ene | 11:00 | carrusel | c24-vuelven-en-enero-es |
+| lun 4 ene | 14:00 | reel | V6-en (repite) |
+| lun 4 ene | 17:00 | slideshow | s16-como-es-la-demo-en |
+| lun 4 ene | 20:00 | carrusel | c30-apps-internas-es |
+| mar 5 ene | 08:00 | carrusel | c24-vuelven-en-enero-en |
+| mar 5 ene | 11:00 | imagen | i28-app-interna-es |
+| mar 5 ene | 14:00 | reel | V11-es (repite) |
+| mar 5 ene | 17:00 | carrusel | c29-sin-tecnicismos-en |
+| mar 5 ene | 20:00 | carrusel | c26-mito-realidad-es |
+| mié 6 ene | 08:00 | slideshow | s02-antes-de-empezar-es (repite) |
+| mié 6 ene | 11:00 | imagen | i31-cada-temporada-en |
+| mié 6 ene | 14:00 | reel | V8-en (repite) |
+| mié 6 ene | 17:00 | slideshow | s19-apps-internas-es |
+| mié 6 ene | 20:00 | imagen | i30-sin-tecnicismos-en |
+| jue 7 ene | 08:00 | imagen | i31-cada-temporada-es |
+| jue 7 ene | 11:00 | imagen | i28-app-interna-en |
+| jue 7 ene | 14:00 | reel | V13-es (repite) |
+| jue 7 ene | 17:00 | imagen | i30-sin-tecnicismos-es |
+| jue 7 ene | 20:00 | carrusel | c26-mito-realidad-en |
+| vie 8 ene | 08:00 | slideshow | s03-productos-prohibidos-en (repite) |
+| vie 8 ene | 11:00 | slideshow | s14-vuelven-en-enero-es |
+| vie 8 ene | 14:00 | reel | V6-es (repite) |
+| vie 8 ene | 17:00 | slideshow | s19-apps-internas-en |
+| vie 8 ene | 20:00 | carrusel | c28-tu-parte-es |
+| sáb 9 ene | 08:00 | slideshow | s14-vuelven-en-enero-en |
+| sáb 9 ene | 11:00 | carrusel | c31-landing-es |
+| sáb 9 ene | 14:00 | reel | V10-en (repite) |
+| sáb 9 ene | 17:00 | imagen | i23-sin-depender-en |
+| sáb 9 ene | 20:00 | imagen | i24-24-horas-es |
+| dom 10 ene | 08:00 | slideshow | s06-app-a-medida-es (repite) |
+| dom 10 ene | 11:00 | imagen | i25-hig-en |
+| dom 10 ene | 14:00 | reel | V11-en (repite) |
+| dom 10 ene | 17:00 | imagen | i26-pasarela-es |
+| dom 10 ene | 20:00 | imagen | i27-tagline-en |
+| lun 11 ene | 08:00 | imagen | i29-auditoria-es |
+| lun 11 ene | 11:00 | imagen | i32-tienda-existente-en |
+| lun 11 ene | 14:00 | reel | V12-es (repite) |
+| lun 11 ene | 17:00 | slideshow | s15-checklist-es |
+| lun 11 ene | 20:00 | slideshow | s17-mito-realidad-en |
+| mar 12 ene | 08:00 | slideshow | s02-antes-de-empezar-en (repite) |
+| mar 12 ene | 11:00 | slideshow | s18-sin-tecnicismos-es |
+| mar 12 ene | 14:00 | reel | V10-es (repite) |
+| mar 12 ene | 17:00 | carrusel | c28-tu-parte-en |
+| mar 12 ene | 20:00 | imagen | i23-sin-depender-es |
+| mié 13 ene | 08:00 | slideshow | s03-productos-prohibidos-es (repite) |
+| mié 13 ene | 11:00 | carrusel | c31-landing-en |
+| mié 13 ene | 14:00 | reel | V12-en (repite) |
+| mié 13 ene | 17:00 | imagen | i25-hig-es |
+| mié 13 ene | 20:00 | imagen | i24-24-horas-en |
+| jue 14 ene | 08:00 | slideshow | s06-app-a-medida-en (repite) |
+| jue 14 ene | 11:00 | imagen | i27-tagline-es |
+| jue 14 ene | 14:00 | reel | V5-es (repite) |
+| jue 14 ene | 17:00 | imagen | i26-pasarela-en |
+| jue 14 ene | 20:00 | imagen | i32-tienda-existente-es |
+| vie 15 ene | 08:00 | imagen | i29-auditoria-en |
+| vie 15 ene | 11:00 | slideshow | s17-mito-realidad-es |
+| vie 15 ene | 14:00 | reel | V4-es (repite) |
+| vie 15 ene | 17:00 | slideshow | s15-checklist-en |
+| vie 15 ene | 20:00 | slideshow | s18-sin-tecnicismos-en |
