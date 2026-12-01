@@ -1,0 +1,1454 @@
+{
+  "tanda": 4,
+  "generado": "2026-12-01",
+  "cuenta": "@appifynative (Instagram)",
+  "cubre": "1–15 ene 2027 (hora de Bogotá)",
+  "notas": [
+    "prioridad 1 = las más fuertes; prioridad 2 = el resto. «cuando» = ventana sugerida (año nuevo 1–3 ene, regreso 4–10 ene); sin «cuando», cualquier día.",
+    "Carruseles e imágenes 4:5 (1080×1350) en PNG; slideshows 9:16 (1080×1920) en MP4 con música, sin voz. Algunos slideshows llevan grabaciones reales de DemoStore dentro del iPhone.",
+    "Cierre de caption elegido por Juan en cada pieza. Apple Pay y wallet digital siempre con * y su nota. Sin precios, sin push, sin promociones ni descuentos.",
+    "Las piezas en inglés solo nombran Stripe. Las capturas de DemoStore están en español también en las piezas en inglés.",
+    "c30 e i28 (app a medida) no llevan precio: el alcance y el precio se acuerdan en una cotización. i30 cita al fundador con el texto de la web, sin foto.",
+    "Rutas relativas a esta carpeta."
+  ],
+  "cierre": {
+    "es": "Agenda una demo en appifynative.com (link en la bio) o escríbenos por DM.",
+    "en": "Book a demo at appifynative.com (link in bio) or send us a DM."
+  },
+  "piezas": [
+    {
+      "id": "c23-propositos-2027-en",
+      "tipo": "carrusel",
+      "idioma": "en",
+      "prioridad": 1,
+      "cuando": "1–3 ene",
+      "tema": "Tres propósitos 2027 para tu tienda",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "carruseles/EN/c23-propositos-2027/01.png",
+          "alt": "Slide 1 of 5. New year. Three resolutions for your store in 2027. For a channel of your own. iPhone showing the home screen of Paso Firme, a demo footwear store."
+        },
+        {
+          "archivo": "carruseles/EN/c23-propositos-2027/02.png",
+          "alt": "Slide 2 of 5. Resolution 1: Customers who buy from their home screen. With your native iOS app, one tap away."
+        },
+        {
+          "archivo": "carruseles/EN/c23-propositos-2027/03.png",
+          "alt": "Slide 3 of 5. Resolution 2: Control the experience. Without depending on search engines or social media."
+        },
+        {
+          "archivo": "carruseles/EN/c23-propositos-2027/04.png",
+          "alt": "Slide 4 of 5. Resolution 3: Direct relationships with your customers. And data you own from your channel."
+        },
+        {
+          "archivo": "carruseles/EN/c23-propositos-2027/05.png",
+          "alt": "Slide 5 of 5. Shall we talk about your app for 2027? “Book a demo” button. appifynative.com, link in bio. Appify Native logo. Demo brands and products, for illustration only."
+        }
+      ],
+      "caption": "Three resolutions for your store in 2027:\n\n1. Customers who buy from their home screen, with your native iOS app one tap away.\n2. Control the experience, without depending on search engines or social media.\n3. Build direct relationships with your customers and own your data.\n\nWe design, build and ship your SwiftUI app for Shopify and WooCommerce stores.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\nDemo brands and products, for illustration only.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "c23-propositos-2027-es",
+      "tipo": "carrusel",
+      "idioma": "es",
+      "prioridad": 1,
+      "cuando": "1–3 ene",
+      "tema": "Tres propósitos 2027 para tu tienda",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "carruseles/ES/c23-propositos-2027/01.png",
+          "alt": "Lámina 1 de 5. Año nuevo. Tres propósitos para tu tienda en 2027. Para tener un canal propio. iPhone con inicio de Paso Firme, una tienda de calzado de demostración."
+        },
+        {
+          "archivo": "carruseles/ES/c23-propositos-2027/02.png",
+          "alt": "Lámina 2 de 5. Propósito 1: Que tus clientes compren desde la pantalla de inicio. Con tu app iOS nativa, a un toque de distancia."
+        },
+        {
+          "archivo": "carruseles/ES/c23-propositos-2027/03.png",
+          "alt": "Lámina 3 de 5. Propósito 2: Controlar la experiencia. Sin depender de buscadores ni redes sociales."
+        },
+        {
+          "archivo": "carruseles/ES/c23-propositos-2027/04.png",
+          "alt": "Lámina 4 de 5. Propósito 3: Relaciones directas con tus clientes. Y datos propios de tu canal."
+        },
+        {
+          "archivo": "carruseles/ES/c23-propositos-2027/05.png",
+          "alt": "Lámina 5 de 5. ¿Hablamos de tu app para 2027? Botón «Agenda una demo». appifynative.com, link en la bio. Logo de Appify Native. Marcas y productos de demostración, solo ilustrativos."
+        }
+      ],
+      "caption": "Tres propósitos para tu tienda en 2027:\n\n1. Que tus clientes compren desde la pantalla de inicio, con tu app iOS nativa a un toque de distancia.\n2. Controlar la experiencia, sin depender de buscadores ni redes sociales.\n3. Crear relaciones directas con tus clientes y recoger datos propios.\n\nDiseñamos, desarrollamos y publicamos tu app en SwiftUI para tiendas Shopify y WooCommerce.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\nMarcas y productos de demostración, solo ilustrativos.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "c24-vuelven-en-enero-en",
+      "tipo": "carrusel",
+      "idioma": "en",
+      "prioridad": 1,
+      "cuando": "4–10 ene",
+      "tema": "Que los clientes de diciembre vuelvan en enero",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "carruseles/EN/c24-vuelven-en-enero/01.png",
+          "alt": "Slide 1 of 6. January. They bought in December. Will they come back in January? Keep your store one tap away. iPhone showing the Aura Active favorites tab."
+        },
+        {
+          "archivo": "carruseles/EN/c24-vuelven-en-enero/02.png",
+          "alt": "Slide 2 of 6. Your store, one tap away. Direct access from the home screen. iPhone showing the home screen of Paso Firme, a demo footwear store."
+        },
+        {
+          "archivo": "carruseles/EN/c24-vuelven-en-enero/03.png",
+          "alt": "Slide 3 of 6. Aura Active: One-tap favorites. For people who come back every season. iPhone showing the Aura Active favorites tab."
+        },
+        {
+          "archivo": "carruseles/EN/c24-vuelven-en-enero/04.png",
+          "alt": "Slide 4 of 6. Paso Firme: Loyalty points on the home screen. Loyalty programs and saved profiles that bring customers back. iPhone showing Paso Firme collections, categories and best sellers, with the loyalty club block."
+        },
+        {
+          "archivo": "carruseles/EN/c24-vuelven-en-enero/05.png",
+          "alt": "Slide 5 of 6. Enterprise plan: Plus digital wallet* for your customers. It depends on your company’s payments account. * Apple Pay and digital wallet are part of the Enterprise plan."
+        },
+        {
+          "archivo": "carruseles/EN/c24-vuelven-en-enero/06.png",
+          "alt": "Slide 6 of 6. Your store, always one tap away. “Book a demo” button. appifynative.com, link in bio. Appify Native logo. Demo brands and products, for illustration only."
+        }
+      ],
+      "caption": "They bought in December. Will they come back in January?\n\nWith your app, your store stays one tap away, with direct access from the home screen. In the demo brands: one-tap favorites in Aura Active for people who come back every season, and a loyalty points block on the Paso Firme home screen. Loyalty programs, digital wallet* and saved profiles that bring customers back.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\n* Apple Pay and digital wallet are part of the Enterprise plan.\nDemo brands and products, for illustration only.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "c24-vuelven-en-enero-es",
+      "tipo": "carrusel",
+      "idioma": "es",
+      "prioridad": 1,
+      "cuando": "4–10 ene",
+      "tema": "Que los clientes de diciembre vuelvan en enero",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "carruseles/ES/c24-vuelven-en-enero/01.png",
+          "alt": "Lámina 1 de 6. Enero. Te compraron en diciembre. ¿Vuelven en enero? Que tu tienda siga a un toque. iPhone con la pestaña de favoritos de Aura Active."
+        },
+        {
+          "archivo": "carruseles/ES/c24-vuelven-en-enero/02.png",
+          "alt": "Lámina 2 de 6. Tu tienda, a un toque de distancia. Acceso directo desde la pantalla de inicio. iPhone con inicio de Paso Firme, una tienda de calzado de demostración."
+        },
+        {
+          "archivo": "carruseles/ES/c24-vuelven-en-enero/03.png",
+          "alt": "Lámina 3 de 6. Aura Active: Favoritos a un toque. Para quien vuelve cada temporada. iPhone con la pestaña de favoritos de Aura Active."
+        },
+        {
+          "archivo": "carruseles/ES/c24-vuelven-en-enero/04.png",
+          "alt": "Lámina 4 de 6. Paso Firme: Un club de puntos en la portada. Programas de lealtad y perfiles guardados que hacen volver al cliente. iPhone con las colecciones, categorías y lo más vendido de Paso Firme, con el bloque del club de puntos."
+        },
+        {
+          "archivo": "carruseles/ES/c24-vuelven-en-enero/05.png",
+          "alt": "Lámina 5 de 6. Plan Enterprise: Y wallet digital* para tus clientes. Depende de la cuenta de pagos de tu empresa. * Apple Pay y wallet digital van en el plan Enterprise."
+        },
+        {
+          "archivo": "carruseles/ES/c24-vuelven-en-enero/06.png",
+          "alt": "Lámina 6 de 6. Tu tienda, siempre a un toque. Botón «Agenda una demo». appifynative.com, link en la bio. Logo de Appify Native. Marcas y productos de demostración, solo ilustrativos."
+        }
+      ],
+      "caption": "Te compraron en diciembre. ¿Vuelven en enero?\n\nCon tu app, tu tienda queda a un toque de distancia, con acceso directo desde la pantalla de inicio. En las marcas de demostración: favoritos a un toque en Aura Active para quien vuelve cada temporada, y un club de puntos en la portada de Paso Firme. Programas de lealtad, wallet digital* y perfiles guardados que hacen volver al cliente.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\n* Apple Pay y wallet digital van en el plan Enterprise.\nMarcas y productos de demostración, solo ilustrativos.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "c25-checklist-en",
+      "tipo": "carrusel",
+      "idioma": "en",
+      "prioridad": 1,
+      "tema": "¿Tu tienda está lista para tener app?",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "carruseles/EN/c25-checklist/01.png",
+          "alt": "Slide 1 of 6. Checklist. Is your store ready for an app? Four questions before we start."
+        },
+        {
+          "archivo": "carruseles/EN/c25-checklist/02.png",
+          "alt": "Slide 2 of 6. Question 1: Do you sell on Shopify or WooCommerce? If you don’t have a store yet, we can build one on WooCommerce too."
+        },
+        {
+          "archivo": "carruseles/EN/c25-checklist/03.png",
+          "alt": "Slide 3 of 6. Question 2: Does your store have API access? The app connects to your store to read catalog, inventory and orders."
+        },
+        {
+          "archivo": "carruseles/EN/c25-checklist/04.png",
+          "alt": "Slide 4 of 6. Question 3: Is your payment gateway verified? Your Stripe account, verified with your company documents."
+        },
+        {
+          "archivo": "carruseles/EN/c25-checklist/05.png",
+          "alt": "Slide 5 of 6. Question 4: Does your catalog meet App Store rules? We check it in the initial audit. Anything that can’t be sold in the app stays for sale on your website."
+        },
+        {
+          "archivo": "carruseles/EN/c25-checklist/06.png",
+          "alt": "Slide 6 of 6. Not sure about one? We’ll cover it in the demo. “Book a demo” button. appifynative.com, link in bio. Appify Native logo."
+        }
+      ],
+      "caption": "Is your store ready for an app? Four questions before we start:\n\n1. Do you sell on Shopify or WooCommerce? If you don’t have a store yet, we can build one on WooCommerce too.\n2. Does your store have API access? The app connects to your store to read catalog, inventory and orders.\n3. Is your Stripe account verified with your company documents?\n4. Does your catalog meet App Store rules? We check it in the initial audit; anything that can’t be sold in the app stays for sale on your website.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "c25-checklist-es",
+      "tipo": "carrusel",
+      "idioma": "es",
+      "prioridad": 1,
+      "tema": "¿Tu tienda está lista para tener app?",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "carruseles/ES/c25-checklist/01.png",
+          "alt": "Lámina 1 de 6. Checklist. ¿Tu tienda está lista para tener app? Cuatro preguntas antes de empezar."
+        },
+        {
+          "archivo": "carruseles/ES/c25-checklist/02.png",
+          "alt": "Lámina 2 de 6. Pregunta 1: ¿Vendes en Shopify o WooCommerce? Si todavía no tienes tienda, también te la montamos en WooCommerce."
+        },
+        {
+          "archivo": "carruseles/ES/c25-checklist/03.png",
+          "alt": "Lámina 3 de 6. Pregunta 2: ¿Tu tienda tiene acceso a su API? La app se conecta a tu tienda para leer catálogo, inventario y pedidos."
+        },
+        {
+          "archivo": "carruseles/ES/c25-checklist/04.png",
+          "alt": "Lámina 4 de 6. Pregunta 3: ¿Tu pasarela de pago está verificada? Con los documentos de tu empresa: Mercado Pago para Colombia o Stripe para el exterior."
+        },
+        {
+          "archivo": "carruseles/ES/c25-checklist/05.png",
+          "alt": "Lámina 5 de 6. Pregunta 4: ¿Tu catálogo cumple las normas de App Store? Lo revisamos en la auditoría inicial. Lo que no se pueda vender en la app sigue a la venta en tu web."
+        },
+        {
+          "archivo": "carruseles/ES/c25-checklist/06.png",
+          "alt": "Lámina 6 de 6. ¿Dudas con alguna? La vemos en la demo. Botón «Agenda una demo». appifynative.com, link en la bio. Logo de Appify Native."
+        }
+      ],
+      "caption": "¿Tu tienda está lista para tener app? Cuatro preguntas antes de empezar:\n\n1. ¿Vendes en Shopify o WooCommerce? Si todavía no tienes tienda, también te la montamos en WooCommerce.\n2. ¿Tu tienda tiene acceso a su API? La app se conecta a tu tienda para leer catálogo, inventario y pedidos.\n3. ¿Tu pasarela de pago está verificada con los documentos de tu empresa? Mercado Pago para Colombia o Stripe para el exterior.\n4. ¿Tu catálogo cumple las normas de App Store? Lo revisamos en la auditoría inicial; lo que no se pueda vender en la app sigue a la venta en tu web.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "c27-como-es-la-demo-en",
+      "tipo": "carrusel",
+      "idioma": "en",
+      "prioridad": 1,
+      "tema": "Qué pasa cuando agendas una demo",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "carruseles/EN/c27-como-es-la-demo/01.png",
+          "alt": "Slide 1 of 6. How it works. What happens when you book a demo? Step by step."
+        },
+        {
+          "archivo": "carruseles/EN/c27-como-es-la-demo/02.png",
+          "alt": "Slide 2 of 6. Step 1: You write to us on the website or by DM. With your platform, your store URL and what you’d like to achieve."
+        },
+        {
+          "archivo": "carruseles/EN/c27-como-es-la-demo/03.png",
+          "alt": "Slide 3 of 6. Step 2: We reply within 24 hours. With the next steps."
+        },
+        {
+          "archivo": "carruseles/EN/c27-como-es-la-demo/04.png",
+          "alt": "Slide 4 of 6. Step 3: We schedule a consultation. To define your app’s roadmap."
+        },
+        {
+          "archivo": "carruseles/EN/c27-como-es-la-demo/05.png",
+          "alt": "Slide 5 of 6. Step 4: We show you the native app in action. With demo brands, and how it can transform your customers’ experience. iPhone showing the home screen of Paso Firme, a demo footwear store; the home screen of Aura Active, a demo activewear store."
+        },
+        {
+          "archivo": "carruseles/EN/c27-como-es-la-demo/06.png",
+          "alt": "Slide 6 of 6. Book your demo. “Book a demo” button. appifynative.com, link in bio. Appify Native logo. Demo brands and products, for illustration only."
+        }
+      ],
+      "caption": "What happens when you book a demo?\n\n1. You write to us on the website or by DM, with your platform, your store URL and what you’d like to achieve.\n2. We reply within 24 hours with the next steps.\n3. We schedule a consultation to define your app’s roadmap.\n4. We show you the native app in action, with demo brands, and how it can transform your customers’ experience.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\nDemo brands and products, for illustration only.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "c27-como-es-la-demo-es",
+      "tipo": "carrusel",
+      "idioma": "es",
+      "prioridad": 1,
+      "tema": "Qué pasa cuando agendas una demo",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "carruseles/ES/c27-como-es-la-demo/01.png",
+          "alt": "Lámina 1 de 6. Cómo funciona. ¿Qué pasa cuando agendas una demo? Paso a paso."
+        },
+        {
+          "archivo": "carruseles/ES/c27-como-es-la-demo/02.png",
+          "alt": "Lámina 2 de 6. Paso 1: Nos escribes por la web o por DM. Con tu plataforma, la URL de tu tienda y lo que te gustaría lograr."
+        },
+        {
+          "archivo": "carruseles/ES/c27-como-es-la-demo/03.png",
+          "alt": "Lámina 3 de 6. Paso 2: Te respondemos en menos de 24 horas. Con los siguientes pasos."
+        },
+        {
+          "archivo": "carruseles/ES/c27-como-es-la-demo/04.png",
+          "alt": "Lámina 4 de 6. Paso 3: Agendamos una consultoría. Para definir la hoja de ruta de tu app."
+        },
+        {
+          "archivo": "carruseles/ES/c27-como-es-la-demo/05.png",
+          "alt": "Lámina 5 de 6. Paso 4: Te mostramos la app nativa en acción. Con marcas de demostración, y cómo puede transformar la experiencia de tus clientes. iPhone con inicio de Paso Firme, una tienda de calzado de demostración; inicio de Aura Active, una tienda de ropa deportiva de demostración."
+        },
+        {
+          "archivo": "carruseles/ES/c27-como-es-la-demo/06.png",
+          "alt": "Lámina 6 de 6. Agenda tu demo. Botón «Agenda una demo». appifynative.com, link en la bio. Logo de Appify Native. Marcas y productos de demostración, solo ilustrativos."
+        }
+      ],
+      "caption": "¿Qué pasa cuando agendas una demo?\n\n1. Nos escribes por la web o por DM, con tu plataforma, la URL de tu tienda y lo que te gustaría lograr.\n2. Te respondemos en menos de 24 horas con los siguientes pasos.\n3. Agendamos una consultoría para definir la hoja de ruta de tu app.\n4. Te mostramos la app nativa en acción, con marcas de demostración, y cómo puede transformar la experiencia de tus clientes.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\nMarcas y productos de demostración, solo ilustrativos.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "i22-2027-inicio-en",
+      "tipo": "imagen",
+      "idioma": "en",
+      "prioridad": 1,
+      "cuando": "1–3 ene",
+      "tema": "In 2027, your customers buy from their home screen.",
+      "fuente": "content.js hero.description",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "imagenes/EN/i22-2027-inicio-EN.png",
+          "alt": "2027. In 2027, your customers buy from their home screen. And you take back control of the channel. iPhone showing the home screen of Aura Active, a demo activewear store. Demo brands and products, for illustration only."
+        }
+      ],
+      "caption": "In 2027, let your customers buy from their home screen while you take back control of the channel. We design, build and ship your SwiftUI app.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\nDemo brands and products, for illustration only.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "i22-2027-inicio-es",
+      "tipo": "imagen",
+      "idioma": "es",
+      "prioridad": 1,
+      "cuando": "1–3 ene",
+      "tema": "En 2027, tus clientes compran desde la pantalla de inicio.",
+      "fuente": "content.js hero.description",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "imagenes/ES/i22-2027-inicio-ES.png",
+          "alt": "2027. En 2027, tus clientes compran desde la pantalla de inicio. Y tú recuperas el control del canal. iPhone con inicio de Aura Active, una tienda de ropa deportiva de demostración. Marcas y productos de demostración, solo ilustrativos."
+        }
+      ],
+      "caption": "En 2027, que tus clientes compren desde la pantalla de inicio y tú recuperes el control del canal. Diseñamos, desarrollamos y publicamos tu app en SwiftUI.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\nMarcas y productos de demostración, solo ilustrativos.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "s13-propositos-2027-en",
+      "tipo": "slideshow",
+      "idioma": "en",
+      "prioridad": 1,
+      "cuando": "1–3 ene",
+      "tema": "Tres propósitos 2027 para tu tienda",
+      "formato": "9:16 1080×1920, video con música sin voz",
+      "archivo": "slideshows/EN/s13-propositos-2027-EN.mp4",
+      "laminas": [
+        {
+          "lamina": 1,
+          "alt": "Slide 1 of 5. New year. Three resolutions for your store in 2027. For a channel of your own. iPhone showing a real screen recording scrolling the Paso Firme home screen."
+        },
+        {
+          "lamina": 2,
+          "alt": "Slide 2 of 5. Resolution 1: Customers who buy from their home screen. With your native iOS app, one tap away."
+        },
+        {
+          "lamina": 3,
+          "alt": "Slide 3 of 5. Resolution 2: Control the experience. Without depending on search engines or social media."
+        },
+        {
+          "lamina": 4,
+          "alt": "Slide 4 of 5. Resolution 3: Direct relationships with your customers. And data you own from your channel."
+        },
+        {
+          "lamina": 5,
+          "alt": "Slide 5 of 5. Shall we talk about your app for 2027? “Book a demo” button. appifynative.com, link in bio. Appify Native logo. Demo brands and products, for illustration only."
+        }
+      ],
+      "caption": "Three resolutions for your store in 2027:\n\n1. Customers who buy from their home screen, with your native iOS app one tap away.\n2. Control the experience, without depending on search engines or social media.\n3. Build direct relationships with your customers and own your data.\n\nWe design, build and ship your SwiftUI app for Shopify and WooCommerce stores.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\nDemo brands and products, for illustration only.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "s13-propositos-2027-es",
+      "tipo": "slideshow",
+      "idioma": "es",
+      "prioridad": 1,
+      "cuando": "1–3 ene",
+      "tema": "Tres propósitos 2027 para tu tienda",
+      "formato": "9:16 1080×1920, video con música sin voz",
+      "archivo": "slideshows/ES/s13-propositos-2027-ES.mp4",
+      "laminas": [
+        {
+          "lamina": 1,
+          "alt": "Lámina 1 de 5. Año nuevo. Tres propósitos para tu tienda en 2027. Para tener un canal propio. iPhone con una grabación real que recorre la portada de Paso Firme."
+        },
+        {
+          "lamina": 2,
+          "alt": "Lámina 2 de 5. Propósito 1: Que tus clientes compren desde la pantalla de inicio. Con tu app iOS nativa, a un toque de distancia."
+        },
+        {
+          "lamina": 3,
+          "alt": "Lámina 3 de 5. Propósito 2: Controlar la experiencia. Sin depender de buscadores ni redes sociales."
+        },
+        {
+          "lamina": 4,
+          "alt": "Lámina 4 de 5. Propósito 3: Relaciones directas con tus clientes. Y datos propios de tu canal."
+        },
+        {
+          "lamina": 5,
+          "alt": "Lámina 5 de 5. ¿Hablamos de tu app para 2027? Botón «Agenda una demo». appifynative.com, link en la bio. Logo de Appify Native. Marcas y productos de demostración, solo ilustrativos."
+        }
+      ],
+      "caption": "Tres propósitos para tu tienda en 2027:\n\n1. Que tus clientes compren desde la pantalla de inicio, con tu app iOS nativa a un toque de distancia.\n2. Controlar la experiencia, sin depender de buscadores ni redes sociales.\n3. Crear relaciones directas con tus clientes y recoger datos propios.\n\nDiseñamos, desarrollamos y publicamos tu app en SwiftUI para tiendas Shopify y WooCommerce.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\nMarcas y productos de demostración, solo ilustrativos.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "s16-como-es-la-demo-en",
+      "tipo": "slideshow",
+      "idioma": "en",
+      "prioridad": 1,
+      "tema": "Qué pasa cuando agendas una demo",
+      "formato": "9:16 1080×1920, video con música sin voz",
+      "archivo": "slideshows/EN/s16-como-es-la-demo-EN.mp4",
+      "laminas": [
+        {
+          "lamina": 1,
+          "alt": "Slide 1 of 6. How it works. What happens when you book a demo? Step by step."
+        },
+        {
+          "lamina": 2,
+          "alt": "Slide 2 of 6. Step 1: You write to us on the website or by DM. With your platform, your store URL and what you’d like to achieve."
+        },
+        {
+          "lamina": 3,
+          "alt": "Slide 3 of 6. Step 2: We reply within 24 hours. With the next steps."
+        },
+        {
+          "lamina": 4,
+          "alt": "Slide 4 of 6. Step 3: We schedule a consultation. To define your app’s roadmap."
+        },
+        {
+          "lamina": 5,
+          "alt": "Slide 5 of 6. Step 4: We show you the native app in action. With demo brands, and how it can transform your customers’ experience. iPhone showing the home screen of Paso Firme, a demo footwear store; the home screen of Aura Active, a demo activewear store."
+        },
+        {
+          "lamina": 6,
+          "alt": "Slide 6 of 6. Book your demo. “Book a demo” button. appifynative.com, link in bio. Appify Native logo. Demo brands and products, for illustration only."
+        }
+      ],
+      "caption": "What happens when you book a demo?\n\n1. You write to us on the website or by DM, with your platform, your store URL and what you’d like to achieve.\n2. We reply within 24 hours with the next steps.\n3. We schedule a consultation to define your app’s roadmap.\n4. We show you the native app in action, with demo brands, and how it can transform your customers’ experience.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\nDemo brands and products, for illustration only.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "s16-como-es-la-demo-es",
+      "tipo": "slideshow",
+      "idioma": "es",
+      "prioridad": 1,
+      "tema": "Qué pasa cuando agendas una demo",
+      "formato": "9:16 1080×1920, video con música sin voz",
+      "archivo": "slideshows/ES/s16-como-es-la-demo-ES.mp4",
+      "laminas": [
+        {
+          "lamina": 1,
+          "alt": "Lámina 1 de 6. Cómo funciona. ¿Qué pasa cuando agendas una demo? Paso a paso."
+        },
+        {
+          "lamina": 2,
+          "alt": "Lámina 2 de 6. Paso 1: Nos escribes por la web o por DM. Con tu plataforma, la URL de tu tienda y lo que te gustaría lograr."
+        },
+        {
+          "lamina": 3,
+          "alt": "Lámina 3 de 6. Paso 2: Te respondemos en menos de 24 horas. Con los siguientes pasos."
+        },
+        {
+          "lamina": 4,
+          "alt": "Lámina 4 de 6. Paso 3: Agendamos una consultoría. Para definir la hoja de ruta de tu app."
+        },
+        {
+          "lamina": 5,
+          "alt": "Lámina 5 de 6. Paso 4: Te mostramos la app nativa en acción. Con marcas de demostración, y cómo puede transformar la experiencia de tus clientes. iPhone con inicio de Paso Firme, una tienda de calzado de demostración; inicio de Aura Active, una tienda de ropa deportiva de demostración."
+        },
+        {
+          "lamina": 6,
+          "alt": "Lámina 6 de 6. Agenda tu demo. Botón «Agenda una demo». appifynative.com, link en la bio. Logo de Appify Native. Marcas y productos de demostración, solo ilustrativos."
+        }
+      ],
+      "caption": "¿Qué pasa cuando agendas una demo?\n\n1. Nos escribes por la web o por DM, con tu plataforma, la URL de tu tienda y lo que te gustaría lograr.\n2. Te respondemos en menos de 24 horas con los siguientes pasos.\n3. Agendamos una consultoría para definir la hoja de ruta de tu app.\n4. Te mostramos la app nativa en acción, con marcas de demostración, y cómo puede transformar la experiencia de tus clientes.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\nMarcas y productos de demostración, solo ilustrativos.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "c26-mito-realidad-en",
+      "tipo": "carrusel",
+      "idioma": "en",
+      "prioridad": 2,
+      "tema": "Mito vs. realidad",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "carruseles/EN/c26-mito-realidad/01.png",
+          "alt": "Slide 1 of 6. Myth vs. fact. What people think about having an app. And what happens. Four myths, four answers."
+        },
+        {
+          "archivo": "carruseles/EN/c26-mito-realidad/02.png",
+          "alt": "Slide 2 of 6. Myth: “I’ll have to manage two catalogs.” Fact: The app connects to your store: catalog, inventory and orders in real time."
+        },
+        {
+          "archivo": "carruseles/EN/c26-mito-realidad/03.png",
+          "alt": "Slide 3 of 6. Myth: “The sales money goes through you.” Fact: Your gateway stays in your company’s name and money goes straight to your account."
+        },
+        {
+          "archivo": "carruseles/EN/c26-mito-realidad/04.png",
+          "alt": "Slide 4 of 6. Myth: “With an agency, Apple’s approval is guaranteed.” Fact: Nobody can guarantee it: it’s Apple’s decision. That’s why we check your catalog before starting."
+        },
+        {
+          "archivo": "carruseles/EN/c26-mito-realidad/05.png",
+          "alt": "Slide 5 of 6. Myth: “After launch, the app just sits there.” Fact: Monthly updates keep it current with iOS, with testing before every submission."
+        },
+        {
+          "archivo": "carruseles/EN/c26-mito-realidad/06.png",
+          "alt": "Slide 6 of 6. Another question? Ask us. “Book a demo” button. appifynative.com, link in bio. Appify Native logo."
+        }
+      ],
+      "caption": "Myth vs. fact:\n\n✗ “I’ll have to manage two catalogs.”\n✓ The app connects to your store: catalog, inventory and orders in real time with Shopify or WooCommerce.\n\n✗ “The sales money goes through you.”\n✓ Your gateway stays in your company’s name and money goes straight to your account.\n\n✗ “With an agency, Apple’s approval is guaranteed.”\n✓ Nobody can guarantee it: it’s Apple’s decision. That’s why we check your catalog before starting.\n\n✗ “After launch, the app just sits there.”\n✓ Monthly releases keep it current with iOS, with testing before every submission.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "c26-mito-realidad-es",
+      "tipo": "carrusel",
+      "idioma": "es",
+      "prioridad": 2,
+      "tema": "Mito vs. realidad",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "carruseles/ES/c26-mito-realidad/01.png",
+          "alt": "Lámina 1 de 6. Mito vs. realidad. Lo que se cree de tener app. Y lo que pasa. Cuatro mitos, cuatro respuestas."
+        },
+        {
+          "archivo": "carruseles/ES/c26-mito-realidad/02.png",
+          "alt": "Lámina 2 de 6. Mito: «Voy a tener que manejar dos catálogos.» Realidad: La app se conecta a tu tienda: catálogo, inventario y pedidos en tiempo real."
+        },
+        {
+          "archivo": "carruseles/ES/c26-mito-realidad/03.png",
+          "alt": "Lámina 3 de 6. Mito: «El dinero de las ventas pasa por ustedes.» Realidad: Tu pasarela va a nombre de tu empresa y el dinero entra directo a tu cuenta."
+        },
+        {
+          "archivo": "carruseles/ES/c26-mito-realidad/04.png",
+          "alt": "Lámina 4 de 6. Mito: «Con una agencia, la aprobación de Apple está garantizada.» Realidad: Nadie puede garantizarla: la decide Apple. Por eso revisamos tu catálogo antes de empezar."
+        },
+        {
+          "archivo": "carruseles/ES/c26-mito-realidad/05.png",
+          "alt": "Lámina 5 de 6. Mito: «Después del lanzamiento, la app se queda quieta.» Realidad: Actualizaciones mensuales para mantenerla al día con iOS, con pruebas antes de cada envío."
+        },
+        {
+          "archivo": "carruseles/ES/c26-mito-realidad/06.png",
+          "alt": "Lámina 6 de 6. ¿Otra duda? Pregúntanos. Botón «Agenda una demo». appifynative.com, link en la bio. Logo de Appify Native."
+        }
+      ],
+      "caption": "Mito vs. realidad:\n\n✗ «Voy a tener que manejar dos catálogos.»\n✓ La app se conecta a tu tienda: catálogo, inventario y pedidos en tiempo real con Shopify o WooCommerce.\n\n✗ «El dinero de las ventas pasa por ustedes.»\n✓ Tu pasarela va a nombre de tu empresa y el dinero entra directo a tu cuenta.\n\n✗ «Con una agencia, la aprobación de Apple está garantizada.»\n✓ Nadie puede garantizarla: la decide Apple. Por eso revisamos tu catálogo antes de empezar.\n\n✗ «Después del lanzamiento, la app se queda quieta.»\n✓ Publicaciones mensuales para mantenerla al día con iOS, con pruebas antes de cada envío.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "c28-tu-parte-en",
+      "tipo": "carrusel",
+      "idioma": "en",
+      "prioridad": 2,
+      "tema": "Lo que nos envías y lo que hacemos nosotros",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "carruseles/EN/c28-tu-parte/01.png",
+          "alt": "Slide 1 of 5. Before we start. What you send us. What we do. Your part is short."
+        },
+        {
+          "archivo": "carruseles/EN/c28-tu-parte/02.png",
+          "alt": "Slide 2 of 5. You: Your part: API access to your Shopify or WooCommerce store; Your Stripe account, verified with your company documents; What you’d like to achieve with the app."
+        },
+        {
+          "archivo": "carruseles/EN/c28-tu-parte/03.png",
+          "alt": "Slide 3 of 5. Us: Our part: Design and development in SwiftUI; Connecting your store and gateway; Publishing and Apple’s review; Maintenance, updates and support."
+        },
+        {
+          "archivo": "carruseles/EN/c28-tu-parte/04.png",
+          "alt": "Slide 4 of 5. No Apple developer account. You don’t need to create or pay for one: publishing and everything with Apple is on us."
+        },
+        {
+          "archivo": "carruseles/EN/c28-tu-parte/05.png",
+          "alt": "Slide 5 of 5. Let’s start with the demo. “Book a demo” button. appifynative.com, link in bio. Appify Native logo."
+        }
+      ],
+      "caption": "What you send us and what we do.\n\nYour part: API access to your Shopify or WooCommerce store, your Stripe account verified with your company documents, and what you’d like to achieve with the app.\n\nOur part: design and development in SwiftUI, connecting your store and gateway, publishing and Apple’s review, and then maintenance, updates and support. You don’t need to create or pay for a developer account.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "c28-tu-parte-es",
+      "tipo": "carrusel",
+      "idioma": "es",
+      "prioridad": 2,
+      "tema": "Lo que nos envías y lo que hacemos nosotros",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "carruseles/ES/c28-tu-parte/01.png",
+          "alt": "Lámina 1 de 5. Antes de empezar. Lo que nos envías. Lo que hacemos nosotros. Tu parte es corta."
+        },
+        {
+          "archivo": "carruseles/ES/c28-tu-parte/02.png",
+          "alt": "Lámina 2 de 5. Tú: Tu parte: Acceso a la API de tu tienda Shopify o WooCommerce; Tu pasarela de pago, verificada con los documentos de tu empresa; Lo que te gustaría lograr con la app."
+        },
+        {
+          "archivo": "carruseles/ES/c28-tu-parte/03.png",
+          "alt": "Lámina 3 de 5. Nosotros: Nuestra parte: Diseño y desarrollo en SwiftUI; Conexión con tu tienda y tu pasarela; Publicación y revisión de Apple; Mantenimiento, actualizaciones y soporte."
+        },
+        {
+          "archivo": "carruseles/ES/c28-tu-parte/04.png",
+          "alt": "Lámina 4 de 5. Sin cuenta de desarrollador de Apple. No necesitas crearla ni pagarla: de la publicación y del trato con Apple nos encargamos nosotros."
+        },
+        {
+          "archivo": "carruseles/ES/c28-tu-parte/05.png",
+          "alt": "Lámina 5 de 5. Empecemos por la demo. Botón «Agenda una demo». appifynative.com, link en la bio. Logo de Appify Native."
+        }
+      ],
+      "caption": "Lo que nos envías y lo que hacemos nosotros.\n\nTu parte: acceso a la API de tu tienda Shopify o WooCommerce, tu pasarela de pago verificada con los documentos de tu empresa (Mercado Pago para Colombia o Stripe para el exterior) y lo que te gustaría lograr con la app.\n\nNuestra parte: diseño y desarrollo en SwiftUI, conexión con tu tienda y tu pasarela, la publicación y la revisión de Apple, y después mantenimiento, actualizaciones y soporte. No necesitas crear ni pagar una cuenta de desarrollador.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "c29-sin-tecnicismos-en",
+      "tipo": "carrusel",
+      "idioma": "en",
+      "prioridad": 2,
+      "tema": "Qué significa nativa, sin tecnicismos",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "carruseles/EN/c29-sin-tecnicismos/01.png",
+          "alt": "Slide 1 of 5. Plain language. What does it mean for your app to be native? Explained simply. iPhone showing a Paso Firme sneaker page with a size selected and an “added to cart” notice."
+        },
+        {
+          "archivo": "carruseles/EN/c29-sin-tecnicismos/02.png",
+          "alt": "Slide 2 of 5. Native, simply: Native: Built with Apple’s own tools for iPhone: SwiftUI and Xcode. Not a wrapped website."
+        },
+        {
+          "archivo": "carruseles/EN/c29-sin-tecnicismos/03.png",
+          "alt": "Slide 3 of 5. What you feel: Haptics: The soft vibration when you buy, save a favorite or confirm. Dark mode: Icons that also look right in the iPhone’s dark mode."
+        },
+        {
+          "archivo": "carruseles/EN/c29-sin-tecnicismos/04.png",
+          "alt": "Slide 4 of 5. For all your customers: Dynamic Type: Text gets bigger if your customer uses large text on their iPhone. VoiceOver: The iPhone reads the screen aloud for anyone who needs it."
+        },
+        {
+          "archivo": "carruseles/EN/c29-sin-tecnicismos/05.png",
+          "alt": "Slide 5 of 5. That’s how we always explain it: in plain language. “Book a demo” button. appifynative.com, link in bio. Appify Native logo. Demo brands and products, for illustration only."
+        }
+      ],
+      "caption": "What does it mean for your app to be native? Simply:\n\nNative: built with Apple’s own tools for iPhone, SwiftUI and Xcode. Not a wrapped website.\nHaptics: the soft vibration when you buy, save a favorite or confirm.\nDark mode: icons (SF Symbols) that also look right in dark mode.\nDynamic Type: text gets bigger if your customer uses large text on their iPhone.\nVoiceOver: the iPhone reads the screen aloud for anyone who needs it.\n\nThat’s how we always explain it: in plain language.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\nDemo brands and products, for illustration only.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "c29-sin-tecnicismos-es",
+      "tipo": "carrusel",
+      "idioma": "es",
+      "prioridad": 2,
+      "tema": "Qué significa nativa, sin tecnicismos",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "carruseles/ES/c29-sin-tecnicismos/01.png",
+          "alt": "Lámina 1 de 5. Sin tecnicismos. ¿Qué significa que tu app sea nativa? Explicado en simple. iPhone con la ficha de un tenis de Paso Firme con la talla elegida y el aviso «Agregado al carrito»."
+        },
+        {
+          "archivo": "carruseles/ES/c29-sin-tecnicismos/02.png",
+          "alt": "Lámina 2 de 5. Nativa, en simple: Nativa: Hecha con las herramientas de Apple para iPhone: SwiftUI y Xcode. No es una web empaquetada."
+        },
+        {
+          "archivo": "carruseles/ES/c29-sin-tecnicismos/03.png",
+          "alt": "Lámina 3 de 5. Lo que se siente: Haptics: La vibración suave al comprar, guardar un favorito o confirmar. Dark mode: Iconos que se ven bien también con el modo oscuro del iPhone."
+        },
+        {
+          "archivo": "carruseles/ES/c29-sin-tecnicismos/04.png",
+          "alt": "Lámina 4 de 5. Para todos tus clientes: Dynamic Type: El texto se agranda si tu cliente usa letra grande en su iPhone. VoiceOver: El iPhone lee la pantalla en voz alta a quien lo necesita."
+        },
+        {
+          "archivo": "carruseles/ES/c29-sin-tecnicismos/05.png",
+          "alt": "Lámina 5 de 5. Así lo explicamos siempre: sin tecnicismos. Botón «Agenda una demo». appifynative.com, link en la bio. Logo de Appify Native. Marcas y productos de demostración, solo ilustrativos."
+        }
+      ],
+      "caption": "¿Qué significa que tu app sea nativa? En simple:\n\nNativa: hecha con las herramientas de Apple para iPhone, SwiftUI y Xcode. No es una web empaquetada.\nHaptics: la vibración suave al comprar, guardar un favorito o confirmar.\nDark mode: iconos (SF Symbols) que se ven bien también con el modo oscuro.\nDynamic Type: el texto se agranda si tu cliente usa letra grande en su iPhone.\nVoiceOver: el iPhone lee la pantalla en voz alta a quien lo necesita.\n\nAsí lo explicamos siempre: sin tecnicismos.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\nMarcas y productos de demostración, solo ilustrativos.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "c30-apps-internas-en",
+      "tipo": "carrusel",
+      "idioma": "en",
+      "prioridad": 2,
+      "tema": "Apps internas para equipos que trabajan fuera",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "carruseles/EN/c30-apps-internas/01.png",
+          "alt": "Slide 1 of 5. Custom app. Does your team work outside the office? Not every app is a store."
+        },
+        {
+          "archivo": "carruseles/EN/c30-apps-internas/02.png",
+          "alt": "Slide 2 of 5. Out in the field: An internal app for: Field orders; Visit scheduling; Inspections and checklists."
+        },
+        {
+          "archivo": "carruseles/EN/c30-apps-internas/03.png",
+          "alt": "Slide 3 of 5. Back at the office: And also for: Inventory control; Reports for your team."
+        },
+        {
+          "archivo": "carruseles/EN/c30-apps-internas/04.png",
+          "alt": "Slide 4 of 5. How we build it: 1. We design and build it in SwiftUI; 2. We hand it to your team; 3. We maintain it with updates and support."
+        },
+        {
+          "archivo": "carruseles/EN/c30-apps-internas/05.png",
+          "alt": "Slide 5 of 5. Tell us how your team works. “Get a custom quote” button. appifynative.com, link in bio. Appify Native logo. Scope and price are agreed in a quote."
+        }
+      ],
+      "caption": "Does your team work outside the office?\n\nWe build internal-use apps with a specific function, other than an online store: field orders, visit scheduling, inspections and checklists, inventory control and reports for your team.\n\nWe design and build it in SwiftUI, hand it to your team, and then maintain it with updates and support. Scope and final price are agreed in a quote.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "c30-apps-internas-es",
+      "tipo": "carrusel",
+      "idioma": "es",
+      "prioridad": 2,
+      "tema": "Apps internas para equipos que trabajan fuera",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "carruseles/ES/c30-apps-internas/01.png",
+          "alt": "Lámina 1 de 5. App a medida. ¿Tu equipo trabaja fuera de la oficina? No todas las apps son tiendas."
+        },
+        {
+          "archivo": "carruseles/ES/c30-apps-internas/02.png",
+          "alt": "Lámina 2 de 5. En la calle: Una app interna para: Pedidos en campo; Agenda de visitas; Inspecciones y checklists."
+        },
+        {
+          "archivo": "carruseles/ES/c30-apps-internas/03.png",
+          "alt": "Lámina 3 de 5. En la oficina: Y también para: Control de inventario; Reportes para tu equipo."
+        },
+        {
+          "archivo": "carruseles/ES/c30-apps-internas/04.png",
+          "alt": "Lámina 4 de 5. Cómo la hacemos: 1. La diseñamos y la desarrollamos en SwiftUI; 2. La entregamos a tu equipo; 3. La mantenemos con actualizaciones y soporte."
+        },
+        {
+          "archivo": "carruseles/ES/c30-apps-internas/05.png",
+          "alt": "Lámina 5 de 5. Cuéntanos cómo trabaja tu equipo. Botón «Cotiza tu app a medida». appifynative.com, link en la bio. Logo de Appify Native. El alcance y el precio se acuerdan en una cotización."
+        }
+      ],
+      "caption": "¿Tu equipo trabaja fuera de la oficina?\n\nHacemos apps de uso interno con una función específica, distintas de una tienda online: pedidos en campo, agenda de visitas, inspecciones y checklists, control de inventario y reportes para tu equipo.\n\nLa diseñamos y la desarrollamos en SwiftUI, la entregamos a tu equipo y después la mantenemos con actualizaciones y soporte. El alcance y el precio final se acuerdan en una cotización.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "c31-landing-en",
+      "tipo": "carrusel",
+      "idioma": "en",
+      "prioridad": 2,
+      "tema": "Landing pages para tus campañas",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "carruseles/EN/c31-landing/01.png",
+          "alt": "Slide 1 of 5. Landing pages. Does your next campaign need a landing page? We build those too."
+        },
+        {
+          "archivo": "carruseles/EN/c31-landing/02.png",
+          "alt": "Slide 2 of 5. Pages built to turn visitors into customers. Copy, design and speed all aimed at your business goal."
+        },
+        {
+          "archivo": "carruseles/EN/c31-landing/03.png",
+          "alt": "Slide 3 of 5. What’s included: Conversion-focused copy and design; Technical SEO and optimized performance; WhatsApp, forms and analytics integration."
+        },
+        {
+          "archivo": "carruseles/EN/c31-landing/04.png",
+          "alt": "Slide 4 of 5. One team for your whole digital channel. Landing pages, e-commerce and native app."
+        },
+        {
+          "archivo": "carruseles/EN/c31-landing/05.png",
+          "alt": "Slide 5 of 5. Start with a landing page. “Book a demo” button. appifynative.com, link in bio. Appify Native logo."
+        }
+      ],
+      "caption": "Does your next campaign need a landing page?\n\nWe build high-impact landing pages: pages built to turn visitors into customers, with copy, design and speed all aimed at your business goal. Conversion-focused copy and design, technical SEO and optimized performance, and WhatsApp, forms and analytics integration.\n\nOne team for your whole digital channel: landing pages, e-commerce and native app.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "c31-landing-es",
+      "tipo": "carrusel",
+      "idioma": "es",
+      "prioridad": 2,
+      "tema": "Landing pages para tus campañas",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "carruseles/ES/c31-landing/01.png",
+          "alt": "Lámina 1 de 5. Landing pages. ¿Tu próxima campaña necesita una landing? También las hacemos."
+        },
+        {
+          "archivo": "carruseles/ES/c31-landing/02.png",
+          "alt": "Lámina 2 de 5. Páginas diseñadas para convertir visitas en clientes. Copy, diseño y velocidad orientados a tu objetivo de negocio."
+        },
+        {
+          "archivo": "carruseles/ES/c31-landing/03.png",
+          "alt": "Lámina 3 de 5. Lo que incluye: Copy y diseño orientados a conversión; SEO técnico y rendimiento optimizado; Integración con WhatsApp, formularios y analytics."
+        },
+        {
+          "archivo": "carruseles/ES/c31-landing/04.png",
+          "alt": "Lámina 4 de 5. Un solo equipo para todo tu canal digital. Landing pages, e-commerce y app nativa."
+        },
+        {
+          "archivo": "carruseles/ES/c31-landing/05.png",
+          "alt": "Lámina 5 de 5. Empieza con una landing. Botón «Agenda una demo». appifynative.com, link en la bio. Logo de Appify Native."
+        }
+      ],
+      "caption": "¿Tu próxima campaña necesita una landing?\n\nHacemos landing pages de alto impacto: páginas diseñadas para convertir visitas en clientes, con copy, diseño y velocidad orientados a tu objetivo de negocio. Copy y diseño orientados a conversión, SEO técnico y rendimiento optimizado, e integración con WhatsApp, formularios y analytics.\n\nUn solo equipo para todo tu canal digital: landing pages, e-commerce y app nativa.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "i23-sin-depender-en",
+      "tipo": "imagen",
+      "idioma": "en",
+      "prioridad": 2,
+      "tema": "Without depending on search engines or social media.",
+      "fuente": "content.js benefits.description",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "imagenes/EN/i23-sin-depender-EN.png",
+          "alt": "Why a native app. Without depending on search engines or social media. With direct relationships with your customers."
+        }
+      ],
+      "caption": "With a native app you control the experience and build direct relationships with your customers, without depending on search engines or social media.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "i23-sin-depender-es",
+      "tipo": "imagen",
+      "idioma": "es",
+      "prioridad": 2,
+      "tema": "Sin depender de buscadores ni redes sociales.",
+      "fuente": "content.js benefits.description",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "imagenes/ES/i23-sin-depender-ES.png",
+          "alt": "Por qué una app nativa. Sin depender de buscadores ni redes sociales. Con relaciones directas con tus clientes."
+        }
+      ],
+      "caption": "Con una app nativa controlas la experiencia y creas relaciones directas con tus clientes, sin depender de buscadores ni redes sociales.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "i24-24-horas-en",
+      "tipo": "imagen",
+      "idioma": "en",
+      "prioridad": 2,
+      "tema": "A reply within 24 hours.",
+      "fuente": "content.js contact.response + contact.description",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "imagenes/EN/i24-24-horas-EN.png",
+          "alt": "Contact. A reply within 24 hours. Tell us about your store."
+        }
+      ],
+      "caption": "Ready to take your ecommerce to iOS? Tell us about your store and we’ll reply within 24 hours.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "i24-24-horas-es",
+      "tipo": "imagen",
+      "idioma": "es",
+      "prioridad": 2,
+      "tema": "Respuesta en menos de 24 horas.",
+      "fuente": "content.js contact.response + contact.description",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "imagenes/ES/i24-24-horas-ES.png",
+          "alt": "Contacto. Respuesta en menos de 24 horas. Cuéntanos sobre tu tienda."
+        }
+      ],
+      "caption": "¿Listo para llevar tu ecommerce a iOS? Cuéntanos sobre tu tienda y te respondemos en menos de 24 horas.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "i25-hig-en",
+      "tipo": "imagen",
+      "idioma": "en",
+      "prioridad": 2,
+      "tema": "SwiftUI screens following Apple’s Human Interface Guidelines.",
+      "fuente": "content.js process.steps[1].description",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "imagenes/EN/i25-hig-EN.png",
+          "alt": "Design. SwiftUI screens following Apple’s Human Interface Guidelines. iPhone showing the Paso Firme shop with filters by type of shoe. Demo brands and products, for illustration only."
+        }
+      ],
+      "caption": "In weeks 2 and 3 we design the prototype with your brand: SwiftUI screens following Apple’s Human Interface Guidelines.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\nDemo brands and products, for illustration only.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "i25-hig-es",
+      "tipo": "imagen",
+      "idioma": "es",
+      "prioridad": 2,
+      "tema": "Pantallas en SwiftUI siguiendo las Human Interface Guidelines de Apple.",
+      "fuente": "content.js process.steps[1].description",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "imagenes/ES/i25-hig-ES.png",
+          "alt": "Diseño. Pantallas en SwiftUI siguiendo las Human Interface Guidelines de Apple. iPhone con la tienda de Paso Firme con filtros por tipo de calzado. Marcas y productos de demostración, solo ilustrativos."
+        }
+      ],
+      "caption": "En las semanas 2 y 3 diseñamos el prototipo con tu marca: pantallas en SwiftUI siguiendo las Human Interface Guidelines de Apple.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\nMarcas y productos de demostración, solo ilustrativos.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "i26-pasarela-en",
+      "tipo": "imagen",
+      "idioma": "en",
+      "prioridad": 2,
+      "tema": "Your gateway stays in your company’s name.",
+      "fuente": "content.js pricing.footnote",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "imagenes/EN/i26-pasarela-EN.png",
+          "alt": "Payments. Your gateway stays in your company’s name. You get paid straight into your Stripe account."
+        }
+      ],
+      "caption": "Your payment gateway stays in your company’s name and you get paid straight into your Stripe account.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "i26-pasarela-es",
+      "tipo": "imagen",
+      "idioma": "es",
+      "prioridad": 2,
+      "tema": "Tu pasarela va a nombre de tu empresa.",
+      "fuente": "content.js pricing.footnote",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "imagenes/ES/i26-pasarela-ES.png",
+          "alt": "Pagos. Tu pasarela va a nombre de tu empresa. Cobras directo en tu cuenta de Stripe o Mercado Pago."
+        }
+      ],
+      "caption": "Tu pasarela de pago va a nombre de tu empresa y cobras directo en tu cuenta de Stripe o Mercado Pago.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "i27-tagline-en",
+      "tipo": "imagen",
+      "idioma": "en",
+      "prioridad": 2,
+      "tema": "Native iOS apps for ecommerce.",
+      "fuente": "content.js footer.tagline + helmet.title",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "imagenes/EN/i27-tagline-EN.png",
+          "alt": "Native iOS apps for ecommerce. For Shopify and WooCommerce stores."
+        }
+      ],
+      "caption": "Native iOS apps for ecommerce: we turn your Shopify or WooCommerce store into a native SwiftUI app, published on the App Store.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "i27-tagline-es",
+      "tipo": "imagen",
+      "idioma": "es",
+      "prioridad": 2,
+      "tema": "Apps iOS nativas para ecommerce.",
+      "fuente": "content.js footer.tagline + helmet.title",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "imagenes/ES/i27-tagline-ES.png",
+          "alt": "Apps iOS nativas para ecommerce. Para tiendas Shopify y WooCommerce."
+        }
+      ],
+      "caption": "Apps iOS nativas para ecommerce: convertimos tu tienda Shopify o WooCommerce en una app nativa en SwiftUI, publicada en App Store.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "i28-app-interna-en",
+      "tipo": "imagen",
+      "idioma": "en",
+      "prioridad": 2,
+      "tema": "An internal app built around how your company works.",
+      "fuente": "content.js pricing.custom.title + body",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "imagenes/EN/i28-app-interna-EN.png",
+          "alt": "Custom app. An internal app built around how your company works. Inventory, field orders, inspections, visits and reports."
+        }
+      ],
+      "caption": "An internal app built around how your company works: inventory control, field orders, inspections and checklists, visit scheduling and reports for your team. Scope and final price are agreed in a quote.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "i28-app-interna-es",
+      "tipo": "imagen",
+      "idioma": "es",
+      "prioridad": 2,
+      "tema": "Una app interna hecha para cómo trabaja tu empresa.",
+      "fuente": "content.js pricing.custom.title + body",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "imagenes/ES/i28-app-interna-ES.png",
+          "alt": "App a medida. Una app interna hecha para cómo trabaja tu empresa. Inventario, pedidos en campo, inspecciones, visitas y reportes."
+        }
+      ],
+      "caption": "Una app interna hecha para cómo trabaja tu empresa: control de inventario, pedidos en campo, inspecciones y checklists, agenda de visitas y reportes para tu equipo. El alcance y el precio final se acuerdan en una cotización.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "i29-auditoria-en",
+      "tipo": "imagen",
+      "idioma": "en",
+      "prioridad": 2,
+      "tema": "We check that your catalog meets App Store rules before we start.",
+      "fuente": "content.js process.steps[0].description",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "imagenes/EN/i29-auditoria-EN.png",
+          "alt": "Week 1. We check that your catalog meets App Store rules before we start. iPhone showing the Aura Active shop filtered by leggings. Demo brands and products, for illustration only."
+        }
+      ],
+      "caption": "Week 1, audit and scope: we review your store, your integrations and whether your catalog meets App Store rules, and define what the app needs.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\nDemo brands and products, for illustration only.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "i29-auditoria-es",
+      "tipo": "imagen",
+      "idioma": "es",
+      "prioridad": 2,
+      "tema": "Revisamos que tu catálogo cumpla las normas de App Store antes de empezar.",
+      "fuente": "content.js process.steps[0].description",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "imagenes/ES/i29-auditoria-ES.png",
+          "alt": "Semana 1. Revisamos que tu catálogo cumpla las normas de App Store antes de empezar. iPhone con la tienda de Aura Active filtrada por leggings. Marcas y productos de demostración, solo ilustrativos."
+        }
+      ],
+      "caption": "Semana 1, auditoría y alcance: revisamos tu tienda, tus integraciones y que tu catálogo cumpla las normas de App Store, y definimos qué necesita la app.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\nMarcas y productos de demostración, solo ilustrativos.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "i30-sin-tecnicismos-en",
+      "tipo": "imagen",
+      "idioma": "en",
+      "prioridad": 2,
+      "tema": "I explain everything in plain language.",
+      "fuente": "content.js founder.description",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "imagenes/EN/i30-sin-tecnicismos-EN.png",
+          "alt": "«I explain everything in plain language.» Juan David Salazar Gil, founder of Appify Native."
+        }
+      ],
+      "caption": "You talk directly to the person building your app. Juan David Salazar Gil spent more than four years advising customers on Apple products in sales and service, so he explains everything in plain language.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "i30-sin-tecnicismos-es",
+      "tipo": "imagen",
+      "idioma": "es",
+      "prioridad": 2,
+      "tema": "Te explico todo sin tecnicismos.",
+      "fuente": "content.js founder.description",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "imagenes/ES/i30-sin-tecnicismos-ES.png",
+          "alt": "«Te explico todo sin tecnicismos.» Juan David Salazar Gil, fundador de Appify Native."
+        }
+      ],
+      "caption": "Hablas directo con quien construye tu app. Juan David Salazar Gil pasó más de cuatro años asesorando clientes en ventas y servicio de productos Apple, así que te explica todo sin tecnicismos.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "i31-cada-temporada-en",
+      "tipo": "imagen",
+      "idioma": "en",
+      "prioridad": 2,
+      "cuando": "4–10 ene",
+      "tema": "One-tap favorites for people who come back every season.",
+      "fuente": "content.js showcase.brands[1].summary",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "imagenes/EN/i31-cada-temporada-EN.png",
+          "alt": "Aura Active. One-tap favorites for people who come back every season. iPhone showing the Aura Active favorites tab. Demo brands and products, for illustration only."
+        }
+      ],
+      "caption": "Aura Active, a demo brand: image-led, quick shopping by garment and one-tap favorites for people who come back every season.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\nDemo brands and products, for illustration only.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "i31-cada-temporada-es",
+      "tipo": "imagen",
+      "idioma": "es",
+      "prioridad": 2,
+      "cuando": "4–10 ene",
+      "tema": "Favoritos a un toque para quien vuelve cada temporada.",
+      "fuente": "content.js showcase.brands[1].summary",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "imagenes/ES/i31-cada-temporada-ES.png",
+          "alt": "Aura Active. Favoritos a un toque para quien vuelve cada temporada. iPhone con la pestaña de favoritos de Aura Active. Marcas y productos de demostración, solo ilustrativos."
+        }
+      ],
+      "caption": "Aura Active, una marca de demostración: mucha imagen, compra rápida por prenda y favoritos a un toque para quien vuelve cada temporada.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\nMarcas y productos de demostración, solo ilustrativos.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "i32-tienda-existente-en",
+      "tipo": "imagen",
+      "idioma": "en",
+      "prioridad": 2,
+      "tema": "The app connects to your existing store.",
+      "fuente": "content.js faq.items[0].a",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "imagenes/EN/i32-tienda-existente-EN.png",
+          "alt": "No platform switch. The app connects to your existing store. Catalog, inventory and orders. iPhone showing the Aura Active shop with items in a grid. Demo brands and products, for illustration only."
+        }
+      ],
+      "caption": "No need to switch platforms: the app connects to your existing store to read catalog, inventory and orders.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\nDemo brands and products, for illustration only.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "i32-tienda-existente-es",
+      "tipo": "imagen",
+      "idioma": "es",
+      "prioridad": 2,
+      "tema": "La app se conecta a tu tienda existente.",
+      "fuente": "content.js faq.items[0].a",
+      "formato": "4:5 1080×1350",
+      "laminas": [
+        {
+          "archivo": "imagenes/ES/i32-tienda-existente-ES.png",
+          "alt": "Sin cambiar de plataforma. La app se conecta a tu tienda existente. Catálogo, inventario y pedidos. iPhone con la tienda de Aura Active con las prendas en cuadrícula. Marcas y productos de demostración, solo ilustrativos."
+        }
+      ],
+      "caption": "No tienes que cambiar de plataforma: la app se conecta a tu tienda existente para leer catálogo, inventario y pedidos.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\nMarcas y productos de demostración, solo ilustrativos.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "s14-vuelven-en-enero-en",
+      "tipo": "slideshow",
+      "idioma": "en",
+      "prioridad": 2,
+      "cuando": "4–10 ene",
+      "tema": "Que los clientes de diciembre vuelvan en enero",
+      "formato": "9:16 1080×1920, video con música sin voz",
+      "archivo": "slideshows/EN/s14-vuelven-en-enero-EN.mp4",
+      "laminas": [
+        {
+          "lamina": 1,
+          "alt": "Slide 1 of 6. January. They bought in December. Will they come back in January? Keep your store one tap away. iPhone showing a real screen recording going from the Aura Active home to its shop."
+        },
+        {
+          "lamina": 2,
+          "alt": "Slide 2 of 6. Your store, one tap away. Direct access from the home screen. iPhone showing the home screen of Paso Firme, a demo footwear store."
+        },
+        {
+          "lamina": 3,
+          "alt": "Slide 3 of 6. Aura Active: One-tap favorites. For people who come back every season. iPhone showing the Aura Active favorites tab."
+        },
+        {
+          "lamina": 4,
+          "alt": "Slide 4 of 6. Paso Firme: Loyalty points on the home screen. Loyalty programs and saved profiles that bring customers back. iPhone showing Paso Firme collections, categories and best sellers, with the loyalty club block."
+        },
+        {
+          "lamina": 5,
+          "alt": "Slide 5 of 6. Enterprise plan: Plus digital wallet* for your customers. It depends on your company’s payments account. * Apple Pay and digital wallet are part of the Enterprise plan."
+        },
+        {
+          "lamina": 6,
+          "alt": "Slide 6 of 6. Your store, always one tap away. “Book a demo” button. appifynative.com, link in bio. Appify Native logo. Demo brands and products, for illustration only."
+        }
+      ],
+      "caption": "They bought in December. Will they come back in January?\n\nWith your app, your store stays one tap away, with direct access from the home screen. In the demo brands: one-tap favorites in Aura Active for people who come back every season, and a loyalty points block on the Paso Firme home screen. Loyalty programs, digital wallet* and saved profiles that bring customers back.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\n* Apple Pay and digital wallet are part of the Enterprise plan.\nDemo brands and products, for illustration only.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "s14-vuelven-en-enero-es",
+      "tipo": "slideshow",
+      "idioma": "es",
+      "prioridad": 2,
+      "cuando": "4–10 ene",
+      "tema": "Que los clientes de diciembre vuelvan en enero",
+      "formato": "9:16 1080×1920, video con música sin voz",
+      "archivo": "slideshows/ES/s14-vuelven-en-enero-ES.mp4",
+      "laminas": [
+        {
+          "lamina": 1,
+          "alt": "Lámina 1 de 6. Enero. Te compraron en diciembre. ¿Vuelven en enero? Que tu tienda siga a un toque. iPhone con una grabación real que pasa del inicio a la tienda de Aura Active."
+        },
+        {
+          "lamina": 2,
+          "alt": "Lámina 2 de 6. Tu tienda, a un toque de distancia. Acceso directo desde la pantalla de inicio. iPhone con inicio de Paso Firme, una tienda de calzado de demostración."
+        },
+        {
+          "lamina": 3,
+          "alt": "Lámina 3 de 6. Aura Active: Favoritos a un toque. Para quien vuelve cada temporada. iPhone con la pestaña de favoritos de Aura Active."
+        },
+        {
+          "lamina": 4,
+          "alt": "Lámina 4 de 6. Paso Firme: Un club de puntos en la portada. Programas de lealtad y perfiles guardados que hacen volver al cliente. iPhone con las colecciones, categorías y lo más vendido de Paso Firme, con el bloque del club de puntos."
+        },
+        {
+          "lamina": 5,
+          "alt": "Lámina 5 de 6. Plan Enterprise: Y wallet digital* para tus clientes. Depende de la cuenta de pagos de tu empresa. * Apple Pay y wallet digital van en el plan Enterprise."
+        },
+        {
+          "lamina": 6,
+          "alt": "Lámina 6 de 6. Tu tienda, siempre a un toque. Botón «Agenda una demo». appifynative.com, link en la bio. Logo de Appify Native. Marcas y productos de demostración, solo ilustrativos."
+        }
+      ],
+      "caption": "Te compraron en diciembre. ¿Vuelven en enero?\n\nCon tu app, tu tienda queda a un toque de distancia, con acceso directo desde la pantalla de inicio. En las marcas de demostración: favoritos a un toque en Aura Active para quien vuelve cada temporada, y un club de puntos en la portada de Paso Firme. Programas de lealtad, wallet digital* y perfiles guardados que hacen volver al cliente.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\n* Apple Pay y wallet digital van en el plan Enterprise.\nMarcas y productos de demostración, solo ilustrativos.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "s15-checklist-en",
+      "tipo": "slideshow",
+      "idioma": "en",
+      "prioridad": 2,
+      "tema": "¿Tu tienda está lista para tener app?",
+      "formato": "9:16 1080×1920, video con música sin voz",
+      "archivo": "slideshows/EN/s15-checklist-EN.mp4",
+      "laminas": [
+        {
+          "lamina": 1,
+          "alt": "Slide 1 of 6. Checklist. Is your store ready for an app? Four questions before we start."
+        },
+        {
+          "lamina": 2,
+          "alt": "Slide 2 of 6. Question 1: Do you sell on Shopify or WooCommerce? If you don’t have a store yet, we can build one on WooCommerce too."
+        },
+        {
+          "lamina": 3,
+          "alt": "Slide 3 of 6. Question 2: Does your store have API access? The app connects to your store to read catalog, inventory and orders."
+        },
+        {
+          "lamina": 4,
+          "alt": "Slide 4 of 6. Question 3: Is your payment gateway verified? Your Stripe account, verified with your company documents."
+        },
+        {
+          "lamina": 5,
+          "alt": "Slide 5 of 6. Question 4: Does your catalog meet App Store rules? We check it in the initial audit. Anything that can’t be sold in the app stays for sale on your website."
+        },
+        {
+          "lamina": 6,
+          "alt": "Slide 6 of 6. Not sure about one? We’ll cover it in the demo. “Book a demo” button. appifynative.com, link in bio. Appify Native logo."
+        }
+      ],
+      "caption": "Is your store ready for an app? Four questions before we start:\n\n1. Do you sell on Shopify or WooCommerce? If you don’t have a store yet, we can build one on WooCommerce too.\n2. Does your store have API access? The app connects to your store to read catalog, inventory and orders.\n3. Is your Stripe account verified with your company documents?\n4. Does your catalog meet App Store rules? We check it in the initial audit; anything that can’t be sold in the app stays for sale on your website.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "s15-checklist-es",
+      "tipo": "slideshow",
+      "idioma": "es",
+      "prioridad": 2,
+      "tema": "¿Tu tienda está lista para tener app?",
+      "formato": "9:16 1080×1920, video con música sin voz",
+      "archivo": "slideshows/ES/s15-checklist-ES.mp4",
+      "laminas": [
+        {
+          "lamina": 1,
+          "alt": "Lámina 1 de 6. Checklist. ¿Tu tienda está lista para tener app? Cuatro preguntas antes de empezar."
+        },
+        {
+          "lamina": 2,
+          "alt": "Lámina 2 de 6. Pregunta 1: ¿Vendes en Shopify o WooCommerce? Si todavía no tienes tienda, también te la montamos en WooCommerce."
+        },
+        {
+          "lamina": 3,
+          "alt": "Lámina 3 de 6. Pregunta 2: ¿Tu tienda tiene acceso a su API? La app se conecta a tu tienda para leer catálogo, inventario y pedidos."
+        },
+        {
+          "lamina": 4,
+          "alt": "Lámina 4 de 6. Pregunta 3: ¿Tu pasarela de pago está verificada? Con los documentos de tu empresa: Mercado Pago para Colombia o Stripe para el exterior."
+        },
+        {
+          "lamina": 5,
+          "alt": "Lámina 5 de 6. Pregunta 4: ¿Tu catálogo cumple las normas de App Store? Lo revisamos en la auditoría inicial. Lo que no se pueda vender en la app sigue a la venta en tu web."
+        },
+        {
+          "lamina": 6,
+          "alt": "Lámina 6 de 6. ¿Dudas con alguna? La vemos en la demo. Botón «Agenda una demo». appifynative.com, link en la bio. Logo de Appify Native."
+        }
+      ],
+      "caption": "¿Tu tienda está lista para tener app? Cuatro preguntas antes de empezar:\n\n1. ¿Vendes en Shopify o WooCommerce? Si todavía no tienes tienda, también te la montamos en WooCommerce.\n2. ¿Tu tienda tiene acceso a su API? La app se conecta a tu tienda para leer catálogo, inventario y pedidos.\n3. ¿Tu pasarela de pago está verificada con los documentos de tu empresa? Mercado Pago para Colombia o Stripe para el exterior.\n4. ¿Tu catálogo cumple las normas de App Store? Lo revisamos en la auditoría inicial; lo que no se pueda vender en la app sigue a la venta en tu web.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "s17-mito-realidad-en",
+      "tipo": "slideshow",
+      "idioma": "en",
+      "prioridad": 2,
+      "tema": "Mito vs. realidad",
+      "formato": "9:16 1080×1920, video con música sin voz",
+      "archivo": "slideshows/EN/s17-mito-realidad-EN.mp4",
+      "laminas": [
+        {
+          "lamina": 1,
+          "alt": "Slide 1 of 6. Myth vs. fact. What people think about having an app. And what happens. Four myths, four answers."
+        },
+        {
+          "lamina": 2,
+          "alt": "Slide 2 of 6. Myth: “I’ll have to manage two catalogs.” Fact: The app connects to your store: catalog, inventory and orders in real time."
+        },
+        {
+          "lamina": 3,
+          "alt": "Slide 3 of 6. Myth: “The sales money goes through you.” Fact: Your gateway stays in your company’s name and money goes straight to your account."
+        },
+        {
+          "lamina": 4,
+          "alt": "Slide 4 of 6. Myth: “With an agency, Apple’s approval is guaranteed.” Fact: Nobody can guarantee it: it’s Apple’s decision. That’s why we check your catalog before starting."
+        },
+        {
+          "lamina": 5,
+          "alt": "Slide 5 of 6. Myth: “After launch, the app just sits there.” Fact: Monthly updates keep it current with iOS, with testing before every submission."
+        },
+        {
+          "lamina": 6,
+          "alt": "Slide 6 of 6. Another question? Ask us. “Book a demo” button. appifynative.com, link in bio. Appify Native logo."
+        }
+      ],
+      "caption": "Myth vs. fact:\n\n✗ “I’ll have to manage two catalogs.”\n✓ The app connects to your store: catalog, inventory and orders in real time with Shopify or WooCommerce.\n\n✗ “The sales money goes through you.”\n✓ Your gateway stays in your company’s name and money goes straight to your account.\n\n✗ “With an agency, Apple’s approval is guaranteed.”\n✓ Nobody can guarantee it: it’s Apple’s decision. That’s why we check your catalog before starting.\n\n✗ “After launch, the app just sits there.”\n✓ Monthly releases keep it current with iOS, with testing before every submission.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "s17-mito-realidad-es",
+      "tipo": "slideshow",
+      "idioma": "es",
+      "prioridad": 2,
+      "tema": "Mito vs. realidad",
+      "formato": "9:16 1080×1920, video con música sin voz",
+      "archivo": "slideshows/ES/s17-mito-realidad-ES.mp4",
+      "laminas": [
+        {
+          "lamina": 1,
+          "alt": "Lámina 1 de 6. Mito vs. realidad. Lo que se cree de tener app. Y lo que pasa. Cuatro mitos, cuatro respuestas."
+        },
+        {
+          "lamina": 2,
+          "alt": "Lámina 2 de 6. Mito: «Voy a tener que manejar dos catálogos.» Realidad: La app se conecta a tu tienda: catálogo, inventario y pedidos en tiempo real."
+        },
+        {
+          "lamina": 3,
+          "alt": "Lámina 3 de 6. Mito: «El dinero de las ventas pasa por ustedes.» Realidad: Tu pasarela va a nombre de tu empresa y el dinero entra directo a tu cuenta."
+        },
+        {
+          "lamina": 4,
+          "alt": "Lámina 4 de 6. Mito: «Con una agencia, la aprobación de Apple está garantizada.» Realidad: Nadie puede garantizarla: la decide Apple. Por eso revisamos tu catálogo antes de empezar."
+        },
+        {
+          "lamina": 5,
+          "alt": "Lámina 5 de 6. Mito: «Después del lanzamiento, la app se queda quieta.» Realidad: Actualizaciones mensuales para mantenerla al día con iOS, con pruebas antes de cada envío."
+        },
+        {
+          "lamina": 6,
+          "alt": "Lámina 6 de 6. ¿Otra duda? Pregúntanos. Botón «Agenda una demo». appifynative.com, link en la bio. Logo de Appify Native."
+        }
+      ],
+      "caption": "Mito vs. realidad:\n\n✗ «Voy a tener que manejar dos catálogos.»\n✓ La app se conecta a tu tienda: catálogo, inventario y pedidos en tiempo real con Shopify o WooCommerce.\n\n✗ «El dinero de las ventas pasa por ustedes.»\n✓ Tu pasarela va a nombre de tu empresa y el dinero entra directo a tu cuenta.\n\n✗ «Con una agencia, la aprobación de Apple está garantizada.»\n✓ Nadie puede garantizarla: la decide Apple. Por eso revisamos tu catálogo antes de empezar.\n\n✗ «Después del lanzamiento, la app se queda quieta.»\n✓ Publicaciones mensuales para mantenerla al día con iOS, con pruebas antes de cada envío.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "s18-sin-tecnicismos-en",
+      "tipo": "slideshow",
+      "idioma": "en",
+      "prioridad": 2,
+      "tema": "Qué significa nativa, sin tecnicismos",
+      "formato": "9:16 1080×1920, video con música sin voz",
+      "archivo": "slideshows/EN/s18-sin-tecnicismos-EN.mp4",
+      "laminas": [
+        {
+          "lamina": 1,
+          "alt": "Slide 1 of 5. Plain language. What does it mean for your app to be native? Explained simply. iPhone showing a real screen recording picking a size in Paso Firme and adding the sneaker to the cart."
+        },
+        {
+          "lamina": 2,
+          "alt": "Slide 2 of 5. Native, simply: Native: Built with Apple’s own tools for iPhone: SwiftUI and Xcode. Not a wrapped website."
+        },
+        {
+          "lamina": 3,
+          "alt": "Slide 3 of 5. What you feel: Haptics: The soft vibration when you buy, save a favorite or confirm. Dark mode: Icons that also look right in the iPhone’s dark mode."
+        },
+        {
+          "lamina": 4,
+          "alt": "Slide 4 of 5. For all your customers: Dynamic Type: Text gets bigger if your customer uses large text on their iPhone. VoiceOver: The iPhone reads the screen aloud for anyone who needs it."
+        },
+        {
+          "lamina": 5,
+          "alt": "Slide 5 of 5. That’s how we always explain it: in plain language. “Book a demo” button. appifynative.com, link in bio. Appify Native logo. Demo brands and products, for illustration only."
+        }
+      ],
+      "caption": "What does it mean for your app to be native? Simply:\n\nNative: built with Apple’s own tools for iPhone, SwiftUI and Xcode. Not a wrapped website.\nHaptics: the soft vibration when you buy, save a favorite or confirm.\nDark mode: icons (SF Symbols) that also look right in dark mode.\nDynamic Type: text gets bigger if your customer uses large text on their iPhone.\nVoiceOver: the iPhone reads the screen aloud for anyone who needs it.\n\nThat’s how we always explain it: in plain language.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\nDemo brands and products, for illustration only.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "s18-sin-tecnicismos-es",
+      "tipo": "slideshow",
+      "idioma": "es",
+      "prioridad": 2,
+      "tema": "Qué significa nativa, sin tecnicismos",
+      "formato": "9:16 1080×1920, video con música sin voz",
+      "archivo": "slideshows/ES/s18-sin-tecnicismos-ES.mp4",
+      "laminas": [
+        {
+          "lamina": 1,
+          "alt": "Lámina 1 de 5. Sin tecnicismos. ¿Qué significa que tu app sea nativa? Explicado en simple. iPhone con una grabación real que elige una talla en Paso Firme y agrega el tenis al carrito."
+        },
+        {
+          "lamina": 2,
+          "alt": "Lámina 2 de 5. Nativa, en simple: Nativa: Hecha con las herramientas de Apple para iPhone: SwiftUI y Xcode. No es una web empaquetada."
+        },
+        {
+          "lamina": 3,
+          "alt": "Lámina 3 de 5. Lo que se siente: Haptics: La vibración suave al comprar, guardar un favorito o confirmar. Dark mode: Iconos que se ven bien también con el modo oscuro del iPhone."
+        },
+        {
+          "lamina": 4,
+          "alt": "Lámina 4 de 5. Para todos tus clientes: Dynamic Type: El texto se agranda si tu cliente usa letra grande en su iPhone. VoiceOver: El iPhone lee la pantalla en voz alta a quien lo necesita."
+        },
+        {
+          "lamina": 5,
+          "alt": "Lámina 5 de 5. Así lo explicamos siempre: sin tecnicismos. Botón «Agenda una demo». appifynative.com, link en la bio. Logo de Appify Native. Marcas y productos de demostración, solo ilustrativos."
+        }
+      ],
+      "caption": "¿Qué significa que tu app sea nativa? En simple:\n\nNativa: hecha con las herramientas de Apple para iPhone, SwiftUI y Xcode. No es una web empaquetada.\nHaptics: la vibración suave al comprar, guardar un favorito o confirmar.\nDark mode: iconos (SF Symbols) que se ven bien también con el modo oscuro.\nDynamic Type: el texto se agranda si tu cliente usa letra grande en su iPhone.\nVoiceOver: el iPhone lee la pantalla en voz alta a quien lo necesita.\n\nAsí lo explicamos siempre: sin tecnicismos.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\nMarcas y productos de demostración, solo ilustrativos.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "s19-apps-internas-en",
+      "tipo": "slideshow",
+      "idioma": "en",
+      "prioridad": 2,
+      "tema": "Apps internas para equipos que trabajan fuera",
+      "formato": "9:16 1080×1920, video con música sin voz",
+      "archivo": "slideshows/EN/s19-apps-internas-EN.mp4",
+      "laminas": [
+        {
+          "lamina": 1,
+          "alt": "Slide 1 of 5. Custom app. Does your team work outside the office? Not every app is a store."
+        },
+        {
+          "lamina": 2,
+          "alt": "Slide 2 of 5. Out in the field: An internal app for: Field orders; Visit scheduling; Inspections and checklists."
+        },
+        {
+          "lamina": 3,
+          "alt": "Slide 3 of 5. Back at the office: And also for: Inventory control; Reports for your team."
+        },
+        {
+          "lamina": 4,
+          "alt": "Slide 4 of 5. How we build it: 1. We design and build it in SwiftUI; 2. We hand it to your team; 3. We maintain it with updates and support."
+        },
+        {
+          "lamina": 5,
+          "alt": "Slide 5 of 5. Tell us how your team works. “Get a custom quote” button. appifynative.com, link in bio. Appify Native logo. Scope and price are agreed in a quote."
+        }
+      ],
+      "caption": "Does your team work outside the office?\n\nWe build internal-use apps with a specific function, other than an online store: field orders, visit scheduling, inspections and checklists, inventory control and reports for your team.\n\nWe design and build it in SwiftUI, hand it to your team, and then maintain it with updates and support. Scope and final price are agreed in a quote.\n\nBook a demo at appifynative.com (link in bio) or send us a DM.\n\n#NativeApp #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    },
+    {
+      "id": "s19-apps-internas-es",
+      "tipo": "slideshow",
+      "idioma": "es",
+      "prioridad": 2,
+      "tema": "Apps internas para equipos que trabajan fuera",
+      "formato": "9:16 1080×1920, video con música sin voz",
+      "archivo": "slideshows/ES/s19-apps-internas-ES.mp4",
+      "laminas": [
+        {
+          "lamina": 1,
+          "alt": "Lámina 1 de 5. App a medida. ¿Tu equipo trabaja fuera de la oficina? No todas las apps son tiendas."
+        },
+        {
+          "lamina": 2,
+          "alt": "Lámina 2 de 5. En la calle: Una app interna para: Pedidos en campo; Agenda de visitas; Inspecciones y checklists."
+        },
+        {
+          "lamina": 3,
+          "alt": "Lámina 3 de 5. En la oficina: Y también para: Control de inventario; Reportes para tu equipo."
+        },
+        {
+          "lamina": 4,
+          "alt": "Lámina 4 de 5. Cómo la hacemos: 1. La diseñamos y la desarrollamos en SwiftUI; 2. La entregamos a tu equipo; 3. La mantenemos con actualizaciones y soporte."
+        },
+        {
+          "lamina": 5,
+          "alt": "Lámina 5 de 5. Cuéntanos cómo trabaja tu equipo. Botón «Cotiza tu app a medida». appifynative.com, link en la bio. Logo de Appify Native. El alcance y el precio se acuerdan en una cotización."
+        }
+      ],
+      "caption": "¿Tu equipo trabaja fuera de la oficina?\n\nHacemos apps de uso interno con una función específica, distintas de una tienda online: pedidos en campo, agenda de visitas, inspecciones y checklists, control de inventario y reportes para tu equipo.\n\nLa diseñamos y la desarrollamos en SwiftUI, la entregamos a tu equipo y después la mantenemos con actualizaciones y soporte. El alcance y el precio final se acuerdan en una cotización.\n\nAgenda una demo en appifynative.com (link en la bio) o escríbenos por DM.\n\n#AppNativa #iOS #SwiftUI #Shopify #WooCommerce #Ecommerce #AppStore"
+    }
+  ]
+}
